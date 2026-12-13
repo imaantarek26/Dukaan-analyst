@@ -1,0 +1,1751 @@
+date,product,city,quantity,sales
+2025-01-01,Sugar 1kg,Rawalpindi,7,1120
+2025-01-01,Cooking Oil,Peshawar,6,15600
+2025-01-01,Tea Pack,Islamabad,1,850
+2025-01-02,Cooking Oil,Lahore,9,23400
+2025-01-02,Cooking Oil,Islamabad,4,10400
+2025-01-03,Soap,Rawalpindi,1,120
+2025-01-04,Flour 10kg,Rawalpindi,7,9450
+2025-01-04,Flour 10kg,Rawalpindi,9,12150
+2025-01-05,Milk Carton,Rawalpindi,2,580
+2025-01-05,Rice 5kg,Islamabad,10,19000
+2025-01-06,Milk Carton,Islamabad,8,2320
+2025-01-06,Flour 10kg,Islamabad,4,5400
+2025-01-06,Tea Pack,Islamabad,2,1700
+2025-01-06,Milk Carton,Islamabad,12,3480
+2025-01-07,Cooking Oil,Lahore,9,23400
+2025-01-08,Biscuits,Islamabad,7,420
+2025-01-08,Milk Carton,Islamabad,6,1740
+2025-01-09,Cooking Oil,Islamabad,2,5200
+2025-01-09,Cooking Oil,Rawalpindi,1,2600
+2025-01-09,Biscuits,Lahore,5,300
+2025-01-09,Milk Carton,Rawalpindi,1,290
+2025-01-10,Biscuits,Rawalpindi,1,60
+2025-01-11,Soap,Islamabad,7,840
+2025-01-11,Sugar 1kg,Rawalpindi,8,1280
+2025-01-12,Soap,Islamabad,9,1080
+2025-01-12,Milk Carton,Peshawar,11,3190
+2025-01-13,Cooking Oil,Islamabad,3,7800
+2025-01-13,Rice 5kg,Rawalpindi,8,15200
+2025-01-14,Rice 5kg,Rawalpindi,3,5700
+2025-01-14,Milk Carton,Islamabad,3,870
+2025-01-14,Rice 5kg,Lahore,8,15200
+2025-01-15,Soap,Islamabad,7,840
+2025-01-15,Soap,Peshawar,1,120
+2025-01-15,Biscuits,Islamabad,3,180
+2025-01-15,Cooking Oil,Islamabad,1,2600
+2025-01-16,Rice 5kg,Islamabad,2,3800
+2025-01-16,Sugar 1kg,Rawalpindi,11,1760
+2025-01-16,Milk Carton,Lahore,8,2320
+2025-01-17,Biscuits,Rawalpindi,8,480
+2025-01-17,Milk Carton,Lahore,12,3480
+2025-01-17,Sugar 1kg,Peshawar,9,1440
+2025-01-17,Milk Carton,Peshawar,3,870
+2025-01-18,Cooking Oil,Islamabad,12,31200
+2025-01-18,Sugar 1kg,Islamabad,6,960
+2025-01-18,Milk Carton,Lahore,11,3190
+2025-01-19,Tea Pack,Rawalpindi,7,5950
+2025-01-19,Biscuits,Peshawar,6,360
+2025-01-20,Biscuits,Islamabad,5,300
+2025-01-20,Milk Carton,Lahore,8,2320
+2025-01-20,Milk Carton,Rawalpindi,6,1740
+2025-01-21,Tea Pack,Islamabad,6,5100
+2025-01-21,Rice 5kg,Rawalpindi,8,15200
+2025-01-21,Cooking Oil,Rawalpindi,11,28600
+2025-01-21,Tea Pack,Islamabad,8,6800
+2025-01-22,Cooking Oil,Islamabad,12,31200
+2025-01-22,Cooking Oil,Peshawar,12,31200
+2025-01-22,Rice 5kg,Islamabad,3,5700
+2025-01-23,Biscuits,Rawalpindi,11,660
+2025-01-23,Sugar 1kg,Peshawar,1,160
+2025-01-24,Sugar 1kg,Rawalpindi,7,1120
+2025-01-25,Rice 5kg,Islamabad,5,9500
+2025-01-25,Milk Carton,Lahore,5,1450
+2025-01-26,Milk Carton,Lahore,8,2320
+2025-01-27,Sugar 1kg,Islamabad,9,1440
+2025-01-27,Biscuits,Lahore,3,180
+2025-01-27,Sugar 1kg,Islamabad,3,480
+2025-01-27,Cooking Oil,Islamabad,9,23400
+2025-01-28,Cooking Oil,Rawalpindi,9,23400
+2025-01-28,Rice 5kg,Islamabad,2,3800
+2025-01-28,Cooking Oil,Peshawar,8,20800
+2025-01-28,Tea Pack,Islamabad,12,10200
+2025-01-29,Tea Pack,Lahore,12,10200
+2025-01-29,Flour 10kg,Rawalpindi,9,12150
+2025-01-29,Biscuits,Rawalpindi,3,180
+2025-01-29,Milk Carton,Islamabad,2,580
+2025-01-30,Flour 10kg,Rawalpindi,2,2700
+2025-01-30,Milk Carton,Rawalpindi,3,870
+2025-01-31,Tea Pack,Rawalpindi,12,10200
+2025-01-31,Biscuits,Lahore,3,180
+2025-01-31,Sugar 1kg,Islamabad,12,1920
+2025-01-31,Milk Carton,Rawalpindi,7,2030
+2025-02-01,Rice 5kg,Islamabad,6,11400
+2025-02-01,Rice 5kg,Islamabad,7,13300
+2025-02-01,Cooking Oil,Lahore,2,5200
+2025-02-02,Cooking Oil,Peshawar,5,13000
+2025-02-03,Flour 10kg,Lahore,3,4050
+2025-02-03,Flour 10kg,Peshawar,7,9450
+2025-02-04,Milk Carton,Lahore,2,580
+2025-02-04,Sugar 1kg,Rawalpindi,7,1120
+2025-02-04,Rice 5kg,Rawalpindi,11,20900
+2025-02-04,Tea Pack,Rawalpindi,2,1700
+2025-02-05,Milk Carton,Peshawar,9,2610
+2025-02-06,Rice 5kg,Peshawar,9,17100
+2025-02-06,Sugar 1kg,Rawalpindi,5,800
+2025-02-07,Flour 10kg,Rawalpindi,9,12150
+2025-02-07,Sugar 1kg,Rawalpindi,5,800
+2025-02-07,Flour 10kg,Lahore,1,1350
+2025-02-08,Biscuits,Rawalpindi,4,240
+2025-02-08,Soap,Lahore,11,1320
+2025-02-09,Flour 10kg,Rawalpindi,12,16200
+2025-02-09,Tea Pack,Rawalpindi,12,10200
+2025-02-09,Milk Carton,Rawalpindi,1,290
+2025-02-09,Flour 10kg,Rawalpindi,7,9450
+2025-02-10,Flour 10kg,Rawalpindi,10,13500
+2025-02-10,Biscuits,Islamabad,3,180
+2025-02-10,Flour 10kg,Peshawar,6,8100
+2025-02-10,Milk Carton,Lahore,4,1160
+2025-02-11,Milk Carton,Rawalpindi,60,17400
+2025-02-11,Biscuits,Rawalpindi,5,300
+2025-02-12,Cooking Oil,Rawalpindi,5,13000
+2025-02-13,Soap,Islamabad,1,120
+2025-02-14,Sugar 1kg,Lahore,11,1760
+2025-02-15,Milk Carton,Rawalpindi,12,3480
+2025-02-15,Sugar 1kg,Lahore,1,160
+2025-02-15,Soap,Islamabad,12,1440
+2025-02-15,Rice 5kg,Lahore,11,20900
+2025-02-16,Cooking Oil,Islamabad,1,2600
+2025-02-16,Cooking Oil,Islamabad,7,18200
+2025-02-17,Tea Pack,Islamabad,8,6800
+2025-02-18,Cooking Oil,Lahore,11,28600
+2025-02-19,Flour 10kg,Rawalpindi,2,2700
+2025-02-19,Tea Pack,Peshawar,4,3400
+2025-02-19,Biscuits,Peshawar,7,420
+2025-02-19,Flour 10kg,Islamabad,1,1350
+2025-02-20,Sugar 1kg,Lahore,6,960
+2025-02-21,Sugar 1kg,Islamabad,1,160
+2025-02-21,Cooking Oil,Islamabad,12,31200
+2025-02-21,Flour 10kg,Lahore,8,10800
+2025-02-22,Flour 10kg,Rawalpindi,2,2700
+2025-02-22,Biscuits,Peshawar,2,120
+2025-02-23,Flour 10kg,Peshawar,7,9450
+2025-02-23,Tea Pack,Rawalpindi,2,1700
+2025-02-23,Flour 10kg,Lahore,6,8100
+2025-02-23,Flour 10kg,Rawalpindi,2,2700
+2025-02-24,Soap,Peshawar,1,120
+2025-02-24,Biscuits,Rawalpindi,7,420
+2025-02-24,Milk Carton,Lahore,7,2030
+2025-02-24,Rice 5kg,Lahore,6,11400
+2025-02-25,Tea Pack,Lahore,12,10200
+2025-02-26,Milk Carton,Peshawar,2,580
+2025-02-26,Cooking Oil,Lahore,6,15600
+2025-02-26,Rice 5kg,Lahore,5,9500
+2025-02-27,Sugar 1kg,Islamabad,4,640
+2025-02-27,Milk Carton,Lahore,4,1160
+2025-02-27,Soap,Islamabad,1,120
+2025-02-28,Cooking Oil,Islamabad,1,2600
+2025-02-28,Sugar 1kg,Islamabad,11,1760
+2025-03-01,Sugar 1kg,Rawalpindi,8,1280
+2025-03-01,Flour 10kg,Islamabad,12,16200
+2025-03-02,Tea Pack,Islamabad,5,4250
+2025-03-02,Cooking Oil,Rawalpindi,3,7800
+2025-03-02,Biscuits,Peshawar,9,540
+2025-03-02,Biscuits,Rawalpindi,7,420
+2025-03-03,Sugar 1kg,Rawalpindi,6,960
+2025-03-04,Flour 10kg,Rawalpindi,10,13500
+2025-03-04,Soap,Islamabad,7,840
+2025-03-04,Soap,Rawalpindi,5,600
+2025-03-05,Milk Carton,Islamabad,3,870
+2025-03-05,Tea Pack,Rawalpindi,2,1700
+2025-03-05,Soap,Peshawar,11,1320
+2025-03-06,Sugar 1kg,Lahore,1,160
+2025-03-07,Biscuits,Peshawar,1,60
+2025-03-07,Biscuits,Rawalpindi,8,480
+2025-03-07,Sugar 1kg,Islamabad,3,480
+2025-03-07,Biscuits,Rawalpindi,2,120
+2025-03-08,Tea Pack,Islamabad,10,8500
+2025-03-08,Flour 10kg,Islamabad,3,4050
+2025-03-09,Cooking Oil,Islamabad,2,5200
+2025-03-09,Tea Pack,Lahore,7,5950
+2025-03-09,Rice 5kg,Peshawar,1,1900
+2025-03-09,Flour 10kg,Lahore,6,8100
+2025-03-10,Tea Pack,Peshawar,9,7650
+2025-03-10,Flour 10kg,Islamabad,1,1350
+2025-03-10,Soap,Islamabad,2,240
+2025-03-10,Milk Carton,Islamabad,4,1160
+2025-03-11,Milk Carton,Rawalpindi,11,3190
+2025-03-11,Flour 10kg,Rawalpindi,12,16200
+2025-03-11,Biscuits,Lahore,4,240
+2025-03-11,Tea Pack,Lahore,8,6800
+2025-03-12,Cooking Oil,Rawalpindi,10,26000
+2025-03-12,Tea Pack,Islamabad,8,6800
+2025-03-12,Sugar 1kg,Rawalpindi,7,1120
+2025-03-13,Soap,Rawalpindi,1,120
+2025-03-13,Biscuits,Lahore,12,720
+2025-03-14,Sugar 1kg,Islamabad,6,960
+2025-03-15,Rice 5kg,Rawalpindi,5,9500
+2025-03-15,Milk Carton,Rawalpindi,6,1740
+2025-03-15,Cooking Oil,Islamabad,5,13000
+2025-03-15,Cooking Oil,Rawalpindi,9,23400
+2025-03-16,Flour 10kg,Lahore,7,9450
+2025-03-16,Tea Pack,Islamabad,6,5100
+2025-03-16,Milk Carton,Islamabad,6,1740
+2025-03-17,Tea Pack,Rawalpindi,11,9350
+2025-03-17,Rice 5kg,Peshawar,8,15200
+2025-03-17,Flour 10kg,Lahore,4,5400
+2025-03-17,Milk Carton,Peshawar,6,1740
+2025-03-18,Flour 10kg,Rawalpindi,12,16200
+2025-03-19,Flour 10kg,Islamabad,1,1350
+2025-03-19,Cooking Oil,Rawalpindi,1,2600
+2025-03-19,Biscuits,Peshawar,7,420
+2025-03-20,Sugar 1kg,Lahore,8,1280
+2025-03-20,Flour 10kg,Islamabad,12,16200
+2025-03-20,Milk Carton,Lahore,6,1740
+2025-03-20,Cooking Oil,Lahore,9,23400
+2025-03-21,Soap,Islamabad,2,240
+2025-03-21,Milk Carton,Lahore,3,870
+2025-03-22,Flour 10kg,Rawalpindi,10,13500
+2025-03-23,Biscuits,Islamabad,3,180
+2025-03-23,Tea Pack,Lahore,12,10200
+2025-03-23,Cooking Oil,Islamabad,5,13000
+2025-03-23,Milk Carton,Rawalpindi,5,1450
+2025-03-24,Sugar 1kg,Rawalpindi,4,640
+2025-03-24,Tea Pack,Rawalpindi,6,5100
+2025-03-25,Tea Pack,Islamabad,11,9350
+2025-03-25,Rice 5kg,Lahore,40,76000
+2025-03-26,Biscuits,Rawalpindi,6,360
+2025-03-26,Cooking Oil,Peshawar,1,2600
+2025-03-27,Cooking Oil,Rawalpindi,6,15600
+2025-03-27,Flour 10kg,Rawalpindi,11,14850
+2025-03-28,Tea Pack,Rawalpindi,1,850
+2025-03-28,Tea Pack,Lahore,5,4250
+2025-03-28,Tea Pack,Islamabad,1,850
+2025-03-29,Sugar 1kg,Rawalpindi,10,1600
+2025-03-29,Biscuits,Islamabad,9,540
+2025-03-29,Soap,Islamabad,11,1320
+2025-03-30,Sugar 1kg,Islamabad,7,1120
+2025-03-31,Flour 10kg,Rawalpindi,7,9450
+2025-03-31,Milk Carton,Lahore,7,2030
+2025-03-31,Milk Carton,Lahore,11,3190
+2025-04-01,Rice 5kg,Islamabad,7,13300
+2025-04-01,Cooking Oil,Rawalpindi,7,18200
+2025-04-02,Sugar 1kg,Rawalpindi,1,160
+2025-04-02,Soap,Peshawar,2,240
+2025-04-03,Sugar 1kg,Islamabad,6,960
+2025-04-03,Cooking Oil,Lahore,2,5200
+2025-04-04,Flour 10kg,Rawalpindi,3,4050
+2025-04-04,Biscuits,Peshawar,6,360
+2025-04-05,Cooking Oil,Lahore,12,31200
+2025-04-05,Sugar 1kg,Rawalpindi,11,1760
+2025-04-05,Soap,Lahore,10,1200
+2025-04-05,Sugar 1kg,Rawalpindi,10,1600
+2025-04-06,Soap,Rawalpindi,6,720
+2025-04-06,Tea Pack,Lahore,1,850
+2025-04-07,Milk Carton,Islamabad,2,580
+2025-04-08,Soap,Islamabad,5,600
+2025-04-08,Milk Carton,Rawalpindi,8,2320
+2025-04-08,Rice 5kg,Islamabad,10,19000
+2025-04-09,Biscuits,Islamabad,3,180
+2025-04-09,Cooking Oil,Rawalpindi,3,7800
+2025-04-09,Biscuits,Rawalpindi,9,540
+2025-04-09,Sugar 1kg,Rawalpindi,2,320
+2025-04-10,Rice 5kg,Islamabad,9,17100
+2025-04-11,Rice 5kg,Lahore,2,3800
+2025-04-11,Cooking Oil,Lahore,4,10400
+2025-04-12,Sugar 1kg,Peshawar,11,1760
+2025-04-12,Cooking Oil,Rawalpindi,6,15600
+2025-04-12,Milk Carton,Lahore,10,2900
+2025-04-13,Flour 10kg,Islamabad,9,12150
+2025-04-13,Flour 10kg,Rawalpindi,10,13500
+2025-04-14,Tea Pack,Islamabad,3,2550
+2025-04-15,Milk Carton,Lahore,7,2030
+2025-04-15,Cooking Oil,Lahore,9,23400
+2025-04-15,Biscuits,Islamabad,9,540
+2025-04-16,Flour 10kg,Rawalpindi,9,12150
+2025-04-17,Flour 10kg,Islamabad,7,9450
+2025-04-17,Milk Carton,Islamabad,6,1740
+2025-04-17,Sugar 1kg,Rawalpindi,10,1600
+2025-04-18,Flour 10kg,Lahore,11,14850
+2025-04-18,Milk Carton,Rawalpindi,240,69600
+2025-04-18,Sugar 1kg,Islamabad,5,800
+2025-04-19,Rice 5kg,Islamabad,3,5700
+2025-04-19,Rice 5kg,Islamabad,1,1900
+2025-04-19,Flour 10kg,Islamabad,2,2700
+2025-04-20,Flour 10kg,Rawalpindi,10,13500
+2025-04-20,Biscuits,Peshawar,3,180
+2025-04-20,Tea Pack,Rawalpindi,12,10200
+2025-04-20,Sugar 1kg,Islamabad,11,1760
+2025-04-21,Rice 5kg,Islamabad,1,1900
+2025-04-21,Milk Carton,Islamabad,10,2900
+2025-04-21,Biscuits,Rawalpindi,4,240
+2025-04-22,Rice 5kg,Rawalpindi,7,13300
+2025-04-23,Rice 5kg,Peshawar,10,19000
+2025-04-24,Soap,Islamabad,4,480
+2025-04-24,Soap,Rawalpindi,10,1200
+2025-04-25,Rice 5kg,Lahore,12,22800
+2025-04-25,Rice 5kg,Lahore,7,13300
+2025-04-25,Biscuits,Islamabad,2,120
+2025-04-26,Cooking Oil,Rawalpindi,5,13000
+2025-04-26,Milk Carton,Peshawar,12,3480
+2025-04-27,Rice 5kg,Islamabad,5,9500
+2025-04-27,Flour 10kg,Peshawar,5,6750
+2025-04-27,Tea Pack,Rawalpindi,2,1700
+2025-04-28,Tea Pack,Rawalpindi,12,10200
+2025-04-28,Milk Carton,Rawalpindi,4,1160
+2025-04-28,Tea Pack,Islamabad,7,5950
+2025-04-29,Biscuits,Lahore,9,540
+2025-04-29,Soap,Lahore,12,1440
+2025-04-29,Tea Pack,Rawalpindi,7,5950
+2025-04-29,Sugar 1kg,Rawalpindi,3,480
+2025-04-30,Milk Carton,Rawalpindi,3,870
+2025-04-30,Sugar 1kg,Rawalpindi,12,1920
+2025-05-01,Rice 5kg,Lahore,2,3800
+2025-05-02,Cooking Oil,Rawalpindi,12,31200
+2025-05-02,Tea Pack,Rawalpindi,4,3400
+2025-05-03,Flour 10kg,Rawalpindi,8,10800
+2025-05-04,Flour 10kg,Rawalpindi,6,8100
+2025-05-04,Milk Carton,Rawalpindi,5,1450
+2025-05-05,Milk Carton,Lahore,10,2900
+2025-05-05,Rice 5kg,Islamabad,7,13300
+2025-05-05,Cooking Oil,Rawalpindi,6,15600
+2025-05-06,Cooking Oil,Rawalpindi,10,26000
+2025-05-06,Rice 5kg,Lahore,9,17100
+2025-05-07,Rice 5kg,Islamabad,6,11400
+2025-05-08,Biscuits,Lahore,10,600
+2025-05-08,Flour 10kg,Rawalpindi,10,13500
+2025-05-09,Tea Pack,Peshawar,8,6800
+2025-05-09,Cooking Oil,Islamabad,8,20800
+2025-05-10,Milk Carton,Peshawar,6,1740
+2025-05-11,Soap,Rawalpindi,11,1320
+2025-05-12,Soap,Rawalpindi,9,1080
+2025-05-12,Tea Pack,Islamabad,8,6800
+2025-05-12,Rice 5kg,Islamabad,6,11400
+2025-05-13,Milk Carton,Islamabad,3,870
+2025-05-13,Flour 10kg,Rawalpindi,10,13500
+2025-05-13,Tea Pack,Rawalpindi,9,7650
+2025-05-13,Sugar 1kg,Rawalpindi,12,1920
+2025-05-14,Milk Carton,Peshawar,3,870
+2025-05-14,Flour 10kg,Rawalpindi,12,16200
+2025-05-14,Cooking Oil,Peshawar,4,10400
+2025-05-15,Flour 10kg,Rawalpindi,7,9450
+2025-05-15,Cooking Oil,Rawalpindi,5,13000
+2025-05-15,Rice 5kg,Lahore,1,1900
+2025-05-16,Flour 10kg,Rawalpindi,8,10800
+2025-05-16,Soap,Peshawar,1,120
+2025-05-17,Soap,Islamabad,4,480
+2025-05-17,Tea Pack,Rawalpindi,11,9350
+2025-05-17,Soap,Lahore,6,720
+2025-05-17,Soap,Lahore,4,480
+2025-05-18,Flour 10kg,Rawalpindi,7,9450
+2025-05-18,Soap,Peshawar,9,1080
+2025-05-19,Milk Carton,Islamabad,1,290
+2025-05-19,Cooking Oil,Rawalpindi,1,2600
+2025-05-20,Milk Carton,Islamabad,2,580
+2025-05-20,Tea Pack,Rawalpindi,12,10200
+2025-05-21,Milk Carton,Islamabad,7,2030
+2025-05-21,Sugar 1kg,Peshawar,7,1120
+2025-05-21,Milk Carton,Rawalpindi,11,3190
+2025-05-22,Rice 5kg,Peshawar,1,1900
+2025-05-22,Milk Carton,Rawalpindi,10,2900
+2025-05-22,Soap,Peshawar,9,1080
+2025-05-22,Soap,Rawalpindi,8,960
+2025-05-23,Tea Pack,Lahore,8,6800
+2025-05-24,Milk Carton,Lahore,11,3190
+2025-05-24,Soap,Lahore,8,960
+2025-05-25,Biscuits,Rawalpindi,6,360
+2025-05-25,Soap,Islamabad,11,1320
+2025-05-26,Biscuits,Lahore,1,60
+2025-05-26,Milk Carton,Rawalpindi,4,1160
+2025-05-27,Soap,Islamabad,10,1200
+2025-05-27,Milk Carton,Lahore,3,870
+2025-05-27,Rice 5kg,Peshawar,2,3800
+2025-05-27,Sugar 1kg,Islamabad,9,1440
+2025-05-28,Rice 5kg,Islamabad,4,7600
+2025-05-29,Cooking Oil,Rawalpindi,10,26000
+2025-05-29,Biscuits,Rawalpindi,6,360
+2025-05-29,Soap,Lahore,9,1080
+2025-05-30,Flour 10kg,Rawalpindi,4,5400
+2025-05-31,Biscuits,Islamabad,11,660
+2025-06-01,Soap,Islamabad,4,480
+2025-06-01,Rice 5kg,Rawalpindi,8,15200
+2025-06-01,Biscuits,Islamabad,4,240
+2025-06-02,Sugar 1kg,Islamabad,6,960
+2025-06-03,Biscuits,Peshawar,6,360
+2025-06-03,Cooking Oil,Islamabad,3,7800
+2025-06-03,Rice 5kg,Islamabad,1,1900
+2025-06-04,Cooking Oil,Lahore,9,23400
+2025-06-04,Sugar 1kg,Islamabad,1,160
+2025-06-04,Sugar 1kg,Islamabad,6,960
+2025-06-05,Biscuits,Peshawar,9,540
+2025-06-05,Flour 10kg,Rawalpindi,7,9450
+2025-06-05,Rice 5kg,Lahore,5,9500
+2025-06-06,Milk Carton,Lahore,9,2610
+2025-06-06,Milk Carton,Lahore,4,1160
+2025-06-06,Milk Carton,Rawalpindi,4,1160
+2025-06-06,Cooking Oil,Islamabad,1,2600
+2025-06-07,Rice 5kg,Rawalpindi,7,13300
+2025-06-07,Tea Pack,Islamabad,8,6800
+2025-06-07,Soap,Islamabad,10,1200
+2025-06-07,Cooking Oil,Islamabad,4,10400
+2025-06-08,Cooking Oil,Rawalpindi,11,28600
+2025-06-08,Cooking Oil,Lahore,11,28600
+2025-06-09,Flour 10kg,Lahore,9,12150
+2025-06-09,Sugar 1kg,Rawalpindi,7,1120
+2025-06-10,Biscuits,Lahore,10,600
+2025-06-11,Soap,Islamabad,8,960
+2025-06-11,Sugar 1kg,Islamabad,8,1280
+2025-06-11,Cooking Oil,Lahore,11,28600
+2025-06-11,Rice 5kg,Islamabad,140,266000
+2025-06-12,Cooking Oil,Rawalpindi,4,10400
+2025-06-13,Flour 10kg,Islamabad,12,16200
+2025-06-14,Rice 5kg,Lahore,6,11400
+2025-06-14,Sugar 1kg,Rawalpindi,12,1920
+2025-06-15,Biscuits,Rawalpindi,11,660
+2025-06-15,Rice 5kg,Rawalpindi,12,22800
+2025-06-15,Cooking Oil,Lahore,7,18200
+2025-06-15,Sugar 1kg,Rawalpindi,8,1280
+2025-06-16,Biscuits,Peshawar,11,660
+2025-06-16,Cooking Oil,Rawalpindi,6,15600
+2025-06-16,Soap,Lahore,8,960
+2025-06-16,Flour 10kg,Rawalpindi,10,13500
+2025-06-17,Rice 5kg,Rawalpindi,3,5700
+2025-06-17,Soap,Islamabad,4,480
+2025-06-17,Tea Pack,Rawalpindi,8,6800
+2025-06-18,Flour 10kg,Peshawar,7,9450
+2025-06-18,Rice 5kg,Lahore,5,9500
+2025-06-18,Sugar 1kg,Lahore,5,800
+2025-06-19,Milk Carton,Islamabad,9,2610
+2025-06-19,Soap,Lahore,4,480
+2025-06-19,Tea Pack,Islamabad,5,4250
+2025-06-19,Biscuits,Rawalpindi,12,720
+2025-06-20,Soap,Islamabad,8,960
+2025-06-21,Cooking Oil,Islamabad,4,10400
+2025-06-21,Flour 10kg,Islamabad,9,12150
+2025-06-21,Tea Pack,Rawalpindi,4,3400
+2025-06-22,Milk Carton,Islamabad,10,2900
+2025-06-22,Sugar 1kg,Peshawar,4,640
+2025-06-22,Milk Carton,Islamabad,2,580
+2025-06-23,Sugar 1kg,Rawalpindi,6,960
+2025-06-24,Cooking Oil,Lahore,1,2600
+2025-06-25,Tea Pack,Rawalpindi,5,4250
+2025-06-25,Cooking Oil,Lahore,8,20800
+2025-06-25,Sugar 1kg,Rawalpindi,5,800
+2025-06-25,Sugar 1kg,Rawalpindi,7,1120
+2025-06-26,Biscuits,Peshawar,8,480
+2025-06-26,Cooking Oil,Peshawar,10,26000
+2025-06-26,Cooking Oil,Rawalpindi,5,13000
+2025-06-27,Soap,Rawalpindi,3,360
+2025-06-28,Tea Pack,Rawalpindi,3,2550
+2025-06-28,Milk Carton,Peshawar,1,290
+2025-06-29,Flour 10kg,Islamabad,9,12150
+2025-06-30,Rice 5kg,Lahore,2,3800
+2025-06-30,Tea Pack,Islamabad,11,9350
+2025-06-30,Biscuits,Rawalpindi,11,660
+2025-06-30,Flour 10kg,Islamabad,7,9450
+2025-07-01,Biscuits,Peshawar,4,240
+2025-07-01,Rice 5kg,Rawalpindi,8,15200
+2025-07-02,Sugar 1kg,Islamabad,4,640
+2025-07-03,Sugar 1kg,Peshawar,8,1280
+2025-07-03,Soap,Islamabad,1,120
+2025-07-03,Milk Carton,Islamabad,6,1740
+2025-07-04,Sugar 1kg,Rawalpindi,6,960
+2025-07-04,Biscuits,Islamabad,9,540
+2025-07-04,Sugar 1kg,Rawalpindi,5,800
+2025-07-05,Flour 10kg,Rawalpindi,10,13500
+2025-07-06,Flour 10kg,Islamabad,8,10800
+2025-07-06,Biscuits,Islamabad,2,120
+2025-07-07,Biscuits,Lahore,5,300
+2025-07-07,Milk Carton,Peshawar,7,2030
+2025-07-08,Cooking Oil,Lahore,7,18200
+2025-07-08,Rice 5kg,Rawalpindi,12,22800
+2025-07-09,Biscuits,Rawalpindi,9,540
+2025-07-10,Flour 10kg,Rawalpindi,3,4050
+2025-07-11,Tea Pack,Rawalpindi,5,4250
+2025-07-11,Sugar 1kg,Lahore,9,1440
+2025-07-11,Tea Pack,Rawalpindi,10,8500
+2025-07-11,Biscuits,Rawalpindi,5,300
+2025-07-12,Flour 10kg,Islamabad,4,5400
+2025-07-12,Soap,Islamabad,12,1440
+2025-07-13,Milk Carton,Lahore,5,1450
+2025-07-13,Biscuits,Peshawar,2,120
+2025-07-13,Biscuits,Rawalpindi,3,180
+2025-07-14,Milk Carton,Rawalpindi,1,290
+2025-07-14,Rice 5kg,Islamabad,6,11400
+2025-07-15,Cooking Oil,Lahore,6,15600
+2025-07-16,Soap,Rawalpindi,10,1200
+2025-07-16,Cooking Oil,Islamabad,12,31200
+2025-07-16,Sugar 1kg,Rawalpindi,1,160
+2025-07-17,Sugar 1kg,Islamabad,2,320
+2025-07-17,Rice 5kg,Islamabad,1,1900
+2025-07-18,Flour 10kg,Islamabad,1,1350
+2025-07-18,Biscuits,Islamabad,9,540
+2025-07-19,Cooking Oil,Rawalpindi,12,31200
+2025-07-19,Biscuits,Lahore,8,480
+2025-07-19,Cooking Oil,Lahore,2,5200
+2025-07-20,Tea Pack,Islamabad,3,2550
+2025-07-20,Soap,Rawalpindi,3,360
+2025-07-21,Soap,Islamabad,10,1200
+2025-07-21,Soap,Rawalpindi,1,120
+2025-07-21,Tea Pack,Lahore,6,5100
+2025-07-21,Milk Carton,Rawalpindi,7,2030
+2025-07-22,Milk Carton,Islamabad,4,1160
+2025-07-22,Rice 5kg,Rawalpindi,6,11400
+2025-07-23,Soap,Rawalpindi,4,480
+2025-07-23,Sugar 1kg,Lahore,7,1120
+2025-07-23,Biscuits,Peshawar,11,660
+2025-07-24,Rice 5kg,Peshawar,11,20900
+2025-07-25,Rice 5kg,Rawalpindi,10,19000
+2025-07-25,Rice 5kg,Rawalpindi,7,13300
+2025-07-25,Cooking Oil,Rawalpindi,5,13000
+2025-07-26,Flour 10kg,Islamabad,2,2700
+2025-07-27,Biscuits,Lahore,2,120
+2025-07-27,Soap,Rawalpindi,10,1200
+2025-07-28,Flour 10kg,Islamabad,8,10800
+2025-07-29,Tea Pack,Islamabad,9,7650
+2025-07-29,Flour 10kg,Lahore,10,13500
+2025-07-29,Rice 5kg,Rawalpindi,4,7600
+2025-07-29,Soap,Peshawar,10,1200
+2025-07-30,Tea Pack,Islamabad,6,5100
+2025-07-30,Flour 10kg,Lahore,4,5400
+2025-07-31,Cooking Oil,Islamabad,10,26000
+2025-07-31,Rice 5kg,Islamabad,9,17100
+2025-08-01,Tea Pack,Rawalpindi,11,9350
+2025-08-02,Milk Carton,Islamabad,3,870
+2025-08-02,Flour 10kg,Lahore,9,12150
+2025-08-02,Biscuits,Lahore,5,300
+2025-08-03,Soap,Lahore,40,4800
+2025-08-03,Cooking Oil,Peshawar,8,20800
+2025-08-04,Soap,Islamabad,5,600
+2025-08-04,Soap,Rawalpindi,8,960
+2025-08-05,Flour 10kg,Islamabad,6,8100
+2025-08-05,Soap,Lahore,11,1320
+2025-08-05,Biscuits,Rawalpindi,7,420
+2025-08-06,Sugar 1kg,Islamabad,7,1120
+2025-08-06,Cooking Oil,Lahore,6,15600
+2025-08-06,Tea Pack,Islamabad,6,5100
+2025-08-07,Rice 5kg,Lahore,1,1900
+2025-08-08,Flour 10kg,Islamabad,9,12150
+2025-08-08,Soap,Rawalpindi,7,840
+2025-08-08,Milk Carton,Islamabad,8,2320
+2025-08-09,Cooking Oil,Islamabad,7,18200
+2025-08-09,Sugar 1kg,Islamabad,4,640
+2025-08-10,Milk Carton,Lahore,12,3480
+2025-08-10,Sugar 1kg,Peshawar,6,960
+2025-08-10,Flour 10kg,Islamabad,9,12150
+2025-08-10,Flour 10kg,Peshawar,12,16200
+2025-08-11,Sugar 1kg,Islamabad,9,1440
+2025-08-11,Tea Pack,Islamabad,7,5950
+2025-08-11,Cooking Oil,Islamabad,6,15600
+2025-08-11,Rice 5kg,Lahore,12,22800
+2025-08-12,Rice 5kg,Rawalpindi,5,9500
+2025-08-12,Rice 5kg,Rawalpindi,11,20900
+2025-08-12,Flour 10kg,Islamabad,11,14850
+2025-08-13,Tea Pack,Rawalpindi,7,5950
+2025-08-13,Cooking Oil,Rawalpindi,1,2600
+2025-08-14,Biscuits,Lahore,10,600
+2025-08-14,Rice 5kg,Rawalpindi,11,20900
+2025-08-14,Tea Pack,Rawalpindi,6,5100
+2025-08-14,Cooking Oil,Rawalpindi,10,26000
+2025-08-15,Rice 5kg,Rawalpindi,1,1900
+2025-08-15,Rice 5kg,Rawalpindi,8,15200
+2025-08-15,Tea Pack,Islamabad,1,850
+2025-08-15,Sugar 1kg,Lahore,6,960
+2025-08-16,Flour 10kg,Peshawar,7,9450
+2025-08-16,Biscuits,Rawalpindi,2,120
+2025-08-16,Tea Pack,Lahore,7,5950
+2025-08-16,Biscuits,Rawalpindi,1,60
+2025-08-17,Sugar 1kg,Rawalpindi,6,960
+2025-08-17,Flour 10kg,Rawalpindi,7,9450
+2025-08-18,Milk Carton,Peshawar,7,2030
+2025-08-18,Soap,Rawalpindi,6,720
+2025-08-18,Biscuits,Islamabad,5,300
+2025-08-18,Flour 10kg,Lahore,11,14850
+2025-08-19,Sugar 1kg,Islamabad,2,320
+2025-08-19,Sugar 1kg,Lahore,9,1440
+2025-08-20,Sugar 1kg,Lahore,6,960
+2025-08-20,Soap,Rawalpindi,11,1320
+2025-08-21,Tea Pack,Islamabad,4,3400
+2025-08-21,Flour 10kg,Islamabad,10,13500
+2025-08-21,Milk Carton,Islamabad,9,2610
+2025-08-21,Tea Pack,Rawalpindi,3,2550
+2025-08-22,Flour 10kg,Rawalpindi,12,16200
+2025-08-23,Flour 10kg,Rawalpindi,1,1350
+2025-08-23,Sugar 1kg,Islamabad,4,640
+2025-08-24,Cooking Oil,Lahore,9,23400
+2025-08-25,Tea Pack,Rawalpindi,2,1700
+2025-08-25,Flour 10kg,Rawalpindi,3,4050
+2025-08-25,Milk Carton,Islamabad,7,2030
+2025-08-26,Flour 10kg,Islamabad,3,4050
+2025-08-26,Milk Carton,Lahore,7,2030
+2025-08-27,Tea Pack,Islamabad,7,5950
+2025-08-27,Sugar 1kg,Peshawar,5,800
+2025-08-27,Tea Pack,Islamabad,12,10200
+2025-08-27,Sugar 1kg,Rawalpindi,7,1120
+2025-08-28,Rice 5kg,Islamabad,9,17100
+2025-08-28,Sugar 1kg,Islamabad,10,1600
+2025-08-28,Flour 10kg,Islamabad,7,9450
+2025-08-28,Rice 5kg,Lahore,2,3800
+2025-08-29,Rice 5kg,Rawalpindi,10,19000
+2025-08-29,Tea Pack,Lahore,11,9350
+2025-08-29,Tea Pack,Rawalpindi,6,5100
+2025-08-30,Tea Pack,Rawalpindi,5,4250
+2025-08-30,Soap,Islamabad,8,960
+2025-08-30,Biscuits,Islamabad,9,540
+2025-08-30,Soap,Peshawar,11,1320
+2025-08-31,Biscuits,Lahore,4,240
+2025-08-31,Flour 10kg,Peshawar,3,4050
+2025-09-01,Flour 10kg,Rawalpindi,4,5400
+2025-09-01,Milk Carton,Islamabad,7,2030
+2025-09-02,Sugar 1kg,Islamabad,11,1760
+2025-09-02,Tea Pack,Islamabad,12,10200
+2025-09-03,Sugar 1kg,Rawalpindi,11,1760
+2025-09-03,Sugar 1kg,Rawalpindi,10,1600
+2025-09-03,Cooking Oil,Peshawar,9,23400
+2025-09-03,Sugar 1kg,Lahore,10,1600
+2025-09-04,Tea Pack,Rawalpindi,2,1700
+2025-09-04,Biscuits,Lahore,4,240
+2025-09-04,Flour 10kg,Rawalpindi,4,5400
+2025-09-04,Cooking Oil,Islamabad,3,7800
+2025-09-05,Flour 10kg,Rawalpindi,3,4050
+2025-09-05,Biscuits,Lahore,8,480
+2025-09-05,Flour 10kg,Peshawar,2,2700
+2025-09-06,Tea Pack,Rawalpindi,9,7650
+2025-09-06,Cooking Oil,Islamabad,11,28600
+2025-09-06,Flour 10kg,Rawalpindi,11,14850
+2025-09-06,Rice 5kg,Lahore,1,1900
+2025-09-07,Milk Carton,Islamabad,3,870
+2025-09-07,Sugar 1kg,Lahore,2,320
+2025-09-07,Milk Carton,Lahore,7,2030
+2025-09-08,Tea Pack,Peshawar,6,5100
+2025-09-08,Flour 10kg,Rawalpindi,4,5400
+2025-09-08,Soap,Islamabad,1,120
+2025-09-09,Sugar 1kg,Islamabad,5,800
+2025-09-09,Sugar 1kg,Rawalpindi,12,1920
+2025-09-09,Soap,Lahore,2,240
+2025-09-09,Biscuits,Rawalpindi,4,240
+2025-09-10,Soap,Islamabad,3,360
+2025-09-11,Milk Carton,Islamabad,2,580
+2025-09-11,Sugar 1kg,Rawalpindi,12,1920
+2025-09-11,Biscuits,Islamabad,10,600
+2025-09-11,Biscuits,Islamabad,2,120
+2025-09-12,Sugar 1kg,Islamabad,7,1120
+2025-09-12,Rice 5kg,Islamabad,12,22800
+2025-09-12,Flour 10kg,Peshawar,10,13500
+2025-09-12,Biscuits,Rawalpindi,11,660
+2025-09-13,Rice 5kg,Lahore,4,7600
+2025-09-13,Cooking Oil,Rawalpindi,3,7800
+2025-09-13,Soap,Islamabad,6,720
+2025-09-14,Flour 10kg,Peshawar,2,2700
+2025-09-14,Tea Pack,Rawalpindi,9,7650
+2025-09-14,Flour 10kg,Islamabad,11,14850
+2025-09-14,Flour 10kg,Islamabad,12,16200
+2025-09-15,Cooking Oil,Islamabad,12,31200
+2025-09-15,Cooking Oil,Lahore,7,18200
+2025-09-16,Cooking Oil,Lahore,11,28600
+2025-09-16,Cooking Oil,Rawalpindi,8,20800
+2025-09-17,Tea Pack,Rawalpindi,10,8500
+2025-09-17,Milk Carton,Rawalpindi,10,2900
+2025-09-18,Rice 5kg,Peshawar,1,1900
+2025-09-18,Biscuits,Rawalpindi,5,300
+2025-09-18,Cooking Oil,Rawalpindi,10,26000
+2025-09-19,Milk Carton,Lahore,3,870
+2025-09-20,Flour 10kg,Islamabad,2,2700
+2025-09-21,Biscuits,Rawalpindi,1,60
+2025-09-21,Milk Carton,Islamabad,9,2610
+2025-09-21,Rice 5kg,Rawalpindi,11,20900
+2025-09-22,Rice 5kg,Lahore,10,19000
+2025-09-22,Biscuits,Rawalpindi,2,120
+2025-09-22,Sugar 1kg,Lahore,9,1440
+2025-09-22,Soap,Rawalpindi,3,360
+2025-09-23,Biscuits,Peshawar,1,60
+2025-09-23,Biscuits,Rawalpindi,9,540
+2025-09-23,Rice 5kg,Lahore,2,3800
+2025-09-24,Biscuits,Islamabad,3,180
+2025-09-24,Tea Pack,Rawalpindi,10,8500
+2025-09-24,Tea Pack,Islamabad,5,4250
+2025-09-24,Rice 5kg,Rawalpindi,4,7600
+2025-09-25,Milk Carton,Peshawar,10,2900
+2025-09-25,Milk Carton,Islamabad,1,290
+2025-09-25,Tea Pack,Lahore,1,850
+2025-09-25,Rice 5kg,Islamabad,11,20900
+2025-09-26,Soap,Peshawar,5,600
+2025-09-26,Milk Carton,Islamabad,10,2900
+2025-09-26,Sugar 1kg,Islamabad,12,1920
+2025-09-27,Tea Pack,Islamabad,7,5950
+2025-09-28,Flour 10kg,Peshawar,4,5400
+2025-09-28,Cooking Oil,Rawalpindi,5,13000
+2025-09-28,Milk Carton,Rawalpindi,9,2610
+2025-09-29,Milk Carton,Islamabad,1,290
+2025-09-29,Biscuits,Rawalpindi,9,540
+2025-09-29,Tea Pack,Rawalpindi,6,5100
+2025-09-29,Biscuits,Islamabad,7,420
+2025-09-30,Sugar 1kg,Rawalpindi,10,1600
+2025-09-30,Flour 10kg,Islamabad,5,6750
+2025-09-30,Milk Carton,Islamabad,2,580
+2025-10-01,Sugar 1kg,Peshawar,5,800
+2025-10-02,Soap,Rawalpindi,12,1440
+2025-10-02,Biscuits,Rawalpindi,6,360
+2025-10-02,Flour 10kg,Rawalpindi,9,12150
+2025-10-03,Tea Pack,Rawalpindi,12,10200
+2025-10-03,Biscuits,Rawalpindi,4,240
+2025-10-03,Cooking Oil,Rawalpindi,4,10400
+2025-10-04,Rice 5kg,Lahore,2,3800
+2025-10-04,Milk Carton,Rawalpindi,12,3480
+2025-10-05,Milk Carton,Rawalpindi,1,290
+2025-10-06,Biscuits,Lahore,7,420
+2025-10-07,Rice 5kg,Rawalpindi,7,13300
+2025-10-07,Milk Carton,Rawalpindi,8,2320
+2025-10-08,Rice 5kg,Islamabad,1,1900
+2025-10-08,Milk Carton,Lahore,1,290
+2025-10-08,Milk Carton,Rawalpindi,3,870
+2025-10-08,Sugar 1kg,Rawalpindi,9,1440
+2025-10-09,Soap,Islamabad,6,720
+2025-10-09,Sugar 1kg,Islamabad,11,1760
+2025-10-09,Tea Pack,Lahore,12,10200
+2025-10-10,Rice 5kg,Lahore,11,20900
+2025-10-10,Biscuits,Islamabad,9,540
+2025-10-10,Flour 10kg,Islamabad,3,4050
+2025-10-10,Cooking Oil,Peshawar,11,28600
+2025-10-11,Tea Pack,Rawalpindi,7,5950
+2025-10-11,Rice 5kg,Rawalpindi,10,19000
+2025-10-12,Sugar 1kg,Rawalpindi,5,800
+2025-10-12,Sugar 1kg,Lahore,3,480
+2025-10-13,Rice 5kg,Rawalpindi,6,11400
+2025-10-13,Biscuits,Rawalpindi,4,240
+2025-10-14,Biscuits,Peshawar,4,240
+2025-10-14,Cooking Oil,Rawalpindi,11,28600
+2025-10-14,Soap,Rawalpindi,11,1320
+2025-10-14,Soap,Rawalpindi,7,840
+2025-10-15,Rice 5kg,Lahore,5,9500
+2025-10-15,Tea Pack,Rawalpindi,4,3400
+2025-10-16,Flour 10kg,Islamabad,5,6750
+2025-10-16,Sugar 1kg,Lahore,8,1280
+2025-10-16,Flour 10kg,Rawalpindi,3,4050
+2025-10-16,Milk Carton,Lahore,1,290
+2025-10-17,Milk Carton,Peshawar,11,3190
+2025-10-17,Tea Pack,Lahore,10,8500
+2025-10-18,Rice 5kg,Lahore,8,15200
+2025-10-18,Flour 10kg,Rawalpindi,11,14850
+2025-10-18,Rice 5kg,Rawalpindi,3,5700
+2025-10-19,Cooking Oil,Rawalpindi,3,7800
+2025-10-19,Soap,Islamabad,6,720
+2025-10-19,Soap,Rawalpindi,6,720
+2025-10-20,Tea Pack,Rawalpindi,11,9350
+2025-10-20,Tea Pack,Rawalpindi,10,8500
+2025-10-21,Rice 5kg,Rawalpindi,6,11400
+2025-10-22,Sugar 1kg,Rawalpindi,9,1440
+2025-10-22,Sugar 1kg,Islamabad,11,1760
+2025-10-22,Cooking Oil,Islamabad,9,23400
+2025-10-22,Cooking Oil,Lahore,6,15600
+2025-10-23,Cooking Oil,Rawalpindi,5,13000
+2025-10-23,Flour 10kg,Rawalpindi,2,2700
+2025-10-24,Soap,Rawalpindi,9,1080
+2025-10-25,Rice 5kg,Rawalpindi,11,20900
+2025-10-25,Milk Carton,Peshawar,12,3480
+2025-10-25,Flour 10kg,Islamabad,7,9450
+2025-10-26,Sugar 1kg,Lahore,7,1120
+2025-10-26,Sugar 1kg,Islamabad,220,35200
+2025-10-26,Flour 10kg,Rawalpindi,12,16200
+2025-10-26,Tea Pack,Rawalpindi,4,3400
+2025-10-27,Rice 5kg,Rawalpindi,7,13300
+2025-10-28,Milk Carton,Rawalpindi,8,2320
+2025-10-28,Biscuits,Islamabad,9,540
+2025-10-28,Soap,Lahore,4,480
+2025-10-28,Soap,Rawalpindi,6,720
+2025-10-29,Milk Carton,Islamabad,2,580
+2025-10-29,Tea Pack,Rawalpindi,10,8500
+2025-10-29,Biscuits,Islamabad,12,720
+2025-10-30,Sugar 1kg,Islamabad,2,320
+2025-10-30,Tea Pack,Rawalpindi,9,7650
+2025-10-31,Sugar 1kg,Islamabad,11,1760
+2025-10-31,Rice 5kg,Lahore,6,11400
+2025-11-01,Cooking Oil,Rawalpindi,7,18200
+2025-11-01,Cooking Oil,Lahore,6,15600
+2025-11-01,Flour 10kg,Rawalpindi,8,10800
+2025-11-01,Flour 10kg,Islamabad,8,10800
+2025-11-02,Sugar 1kg,Islamabad,9,1440
+2025-11-02,Milk Carton,Rawalpindi,8,2320
+2025-11-02,Milk Carton,Rawalpindi,9,2610
+2025-11-02,Rice 5kg,Islamabad,9,17100
+2025-11-03,Sugar 1kg,Rawalpindi,5,800
+2025-11-04,Flour 10kg,Islamabad,4,5400
+2025-11-04,Biscuits,Islamabad,2,120
+2025-11-04,Flour 10kg,Peshawar,10,13500
+2025-11-05,Soap,Lahore,6,720
+2025-11-05,Soap,Lahore,7,840
+2025-11-05,Milk Carton,Islamabad,4,1160
+2025-11-05,Tea Pack,Rawalpindi,12,10200
+2025-11-06,Milk Carton,Islamabad,2,580
+2025-11-06,Soap,Peshawar,9,1080
+2025-11-07,Cooking Oil,Peshawar,10,26000
+2025-11-08,Soap,Rawalpindi,8,960
+2025-11-08,Soap,Lahore,8,960
+2025-11-08,Rice 5kg,Rawalpindi,11,20900
+2025-11-08,Rice 5kg,Rawalpindi,11,20900
+2025-11-09,Biscuits,Lahore,2,120
+2025-11-09,Rice 5kg,Lahore,2,3800
+2025-11-09,Tea Pack,Lahore,10,8500
+2025-11-09,Tea Pack,Lahore,12,10200
+2025-11-10,Sugar 1kg,Lahore,7,1120
+2025-11-10,Sugar 1kg,Islamabad,6,960
+2025-11-10,Rice 5kg,Rawalpindi,3,5700
+2025-11-10,Flour 10kg,Rawalpindi,2,2700
+2025-11-11,Soap,Islamabad,9,1080
+2025-11-11,Flour 10kg,Rawalpindi,5,6750
+2025-11-11,Soap,Rawalpindi,9,1080
+2025-11-12,Tea Pack,Peshawar,9,7650
+2025-11-13,Sugar 1kg,Rawalpindi,6,960
+2025-11-13,Biscuits,Rawalpindi,12,720
+2025-11-13,Milk Carton,Islamabad,1,290
+2025-11-13,Milk Carton,Lahore,1,290
+2025-11-14,Tea Pack,Peshawar,12,10200
+2025-11-14,Biscuits,Islamabad,7,420
+2025-11-14,Tea Pack,Lahore,1,850
+2025-11-15,Rice 5kg,Rawalpindi,3,5700
+2025-11-16,Sugar 1kg,Islamabad,1,160
+2025-11-16,Sugar 1kg,Lahore,8,1280
+2025-11-16,Flour 10kg,Rawalpindi,4,5400
+2025-11-16,Tea Pack,Rawalpindi,9,7650
+2025-11-17,Rice 5kg,Lahore,7,13300
+2025-11-18,Soap,Peshawar,3,360
+2025-11-18,Sugar 1kg,Islamabad,1,160
+2025-11-18,Tea Pack,Lahore,10,8500
+2025-11-18,Sugar 1kg,Rawalpindi,5,800
+2025-11-19,Sugar 1kg,Rawalpindi,11,1760
+2025-11-19,Rice 5kg,Islamabad,6,11400
+2025-11-20,Cooking Oil,Lahore,4,10400
+2025-11-20,Soap,Rawalpindi,6,720
+2025-11-21,Cooking Oil,Peshawar,11,28600
+2025-11-21,Cooking Oil,Rawalpindi,5,13000
+2025-11-21,Biscuits,Rawalpindi,2,120
+2025-11-22,Cooking Oil,Rawalpindi,4,10400
+2025-11-22,Tea Pack,Rawalpindi,10,8500
+2025-11-22,Cooking Oil,Peshawar,1,2600
+2025-11-23,Rice 5kg,Islamabad,3,5700
+2025-11-23,Tea Pack,Rawalpindi,6,5100
+2025-11-23,Flour 10kg,Islamabad,2,2700
+2025-11-24,Sugar 1kg,Rawalpindi,10,1600
+2025-11-25,Cooking Oil,Rawalpindi,7,18200
+2025-11-26,Cooking Oil,Lahore,6,15600
+2025-11-26,Milk Carton,Rawalpindi,3,870
+2025-11-26,Rice 5kg,Islamabad,11,20900
+2025-11-27,Flour 10kg,Rawalpindi,2,2700
+2025-11-27,Sugar 1kg,Islamabad,8,1280
+2025-11-28,Biscuits,Islamabad,4,240
+2025-11-28,Flour 10kg,Rawalpindi,6,8100
+2025-11-28,Tea Pack,Lahore,3,2550
+2025-11-29,Cooking Oil,Rawalpindi,1,2600
+2025-11-29,Tea Pack,Rawalpindi,12,10200
+2025-11-30,Sugar 1kg,Islamabad,5,800
+2025-11-30,Cooking Oil,Rawalpindi,5,13000
+2025-12-01,Tea Pack,Lahore,4,3400
+2025-12-01,Rice 5kg,Rawalpindi,4,7600
+2025-12-02,Rice 5kg,Islamabad,4,7600
+2025-12-03,Milk Carton,Islamabad,2,580
+2025-12-03,Sugar 1kg,Peshawar,1,160
+2025-12-03,Soap,Rawalpindi,1,120
+2025-12-04,Sugar 1kg,Rawalpindi,6,960
+2025-12-04,Tea Pack,Peshawar,11,9350
+2025-12-05,Biscuits,Lahore,1,60
+2025-12-06,Cooking Oil,Rawalpindi,4,10400
+2025-12-07,Soap,Peshawar,2,240
+2025-12-07,Sugar 1kg,Lahore,8,1280
+2025-12-07,Sugar 1kg,Peshawar,5,800
+2025-12-08,Biscuits,Islamabad,11,660
+2025-12-09,Cooking Oil,Lahore,2,5200
+2025-12-09,Flour 10kg,Islamabad,4,5400
+2025-12-09,Tea Pack,Peshawar,8,6800
+2025-12-10,Soap,Lahore,11,1320
+2025-12-11,Soap,Rawalpindi,7,840
+2025-12-11,Milk Carton,Lahore,11,3190
+2025-12-11,Flour 10kg,Islamabad,1,1350
+2025-12-12,Biscuits,Rawalpindi,7,420
+2025-12-13,Milk Carton,Rawalpindi,9,2610
+2025-12-13,Biscuits,Rawalpindi,10,600
+2025-12-14,Sugar 1kg,Islamabad,12,1920
+2025-12-14,Tea Pack,Islamabad,2,1700
+2025-12-14,Soap,Rawalpindi,3,360
+2025-12-15,Milk Carton,Lahore,3,870
+2025-12-15,Soap,Peshawar,5,600
+2025-12-16,Sugar 1kg,Rawalpindi,7,1120
+2025-12-16,Sugar 1kg,Islamabad,2,320
+2025-12-17,Milk Carton,Islamabad,11,3190
+2025-12-17,Soap,Lahore,3,360
+2025-12-17,Soap,Rawalpindi,2,240
+2025-12-18,Flour 10kg,Lahore,6,8100
+2025-12-18,Soap,Rawalpindi,9,1080
+2025-12-18,Biscuits,Peshawar,8,480
+2025-12-19,Cooking Oil,Rawalpindi,9,23400
+2025-12-20,Biscuits,Islamabad,1,60
+2025-12-20,Rice 5kg,Islamabad,5,9500
+2025-12-21,Soap,Islamabad,3,360
+2025-12-22,Tea Pack,Rawalpindi,5,4250
+2025-12-22,Soap,Peshawar,11,1320
+2025-12-22,Soap,Lahore,8,960
+2025-12-23,Milk Carton,Islamabad,3,870
+2025-12-23,Rice 5kg,Rawalpindi,9,17100
+2025-12-23,Rice 5kg,Islamabad,3,5700
+2025-12-24,Rice 5kg,Rawalpindi,10,19000
+2025-12-24,Milk Carton,Rawalpindi,12,3480
+2025-12-24,Biscuits,Peshawar,4,240
+2025-12-25,Cooking Oil,Rawalpindi,11,28600
+2025-12-25,Soap,Rawalpindi,8,960
+2025-12-25,Biscuits,Islamabad,9,540
+2025-12-25,Milk Carton,Lahore,1,290
+2025-12-26,Soap,Rawalpindi,2,240
+2025-12-26,Soap,Lahore,9,1080
+2025-12-26,Cooking Oil,Rawalpindi,5,13000
+2025-12-26,Flour 10kg,Rawalpindi,6,8100
+2025-12-27,Cooking Oil,Islamabad,9,23400
+2025-12-27,Soap,Rawalpindi,12,1440
+2025-12-28,Cooking Oil,Peshawar,7,18200
+2025-12-28,Milk Carton,Lahore,7,2030
+2025-12-29,Sugar 1kg,Islamabad,12,1920
+2025-12-29,Soap,Rawalpindi,11,1320
+2025-12-29,Tea Pack,Peshawar,6,5100
+2025-12-30,Rice 5kg,Islamabad,10,19000
+2025-12-31,Tea Pack,Lahore,10,8500
+2025-12-31,Sugar 1kg,Lahore,3,480
+2025-12-31,Tea Pack,Rawalpindi,9,7650
+2025-12-31,Rice 5kg,Peshawar,12,22800
+2026-01-01,Flour 10kg,Lahore,3,4050
+2026-01-01,Soap,Lahore,10,1200
+2026-01-01,Flour 10kg,Rawalpindi,10,13500
+2026-01-01,Cooking Oil,Peshawar,6,15600
+2026-01-02,Milk Carton,Rawalpindi,1,290
+2026-01-03,Tea Pack,Lahore,1,850
+2026-01-03,Biscuits,Peshawar,5,300
+2026-01-03,Rice 5kg,Islamabad,1,1900
+2026-01-04,Tea Pack,Rawalpindi,5,4250
+2026-01-04,Milk Carton,Rawalpindi,9,2610
+2026-01-04,Tea Pack,Lahore,5,4250
+2026-01-04,Rice 5kg,Rawalpindi,4,7600
+2026-01-05,Soap,Islamabad,6,720
+2026-01-05,Cooking Oil,Rawalpindi,10,26000
+2026-01-05,Soap,Lahore,4,480
+2026-01-06,Milk Carton,Peshawar,9,2610
+2026-01-07,Biscuits,Islamabad,10,600
+2026-01-08,Tea Pack,Rawalpindi,6,5100
+2026-01-08,Sugar 1kg,Rawalpindi,5,800
+2026-01-08,Rice 5kg,Lahore,8,15200
+2026-01-08,Tea Pack,Lahore,5,4250
+2026-01-09,Rice 5kg,Lahore,12,22800
+2026-01-09,Cooking Oil,Rawalpindi,6,15600
+2026-01-09,Flour 10kg,Rawalpindi,9,12150
+2026-01-10,Milk Carton,Lahore,5,1450
+2026-01-10,Milk Carton,Lahore,7,2030
+2026-01-10,Biscuits,Lahore,2,120
+2026-01-11,Biscuits,Peshawar,8,480
+2026-01-11,Milk Carton,Peshawar,8,2320
+2026-01-11,Cooking Oil,Islamabad,9,23400
+2026-01-12,Milk Carton,Peshawar,5,1450
+2026-01-12,Tea Pack,Lahore,12,10200
+2026-01-13,Soap,Lahore,3,360
+2026-01-13,Sugar 1kg,Rawalpindi,3,480
+2026-01-13,Soap,Lahore,1,120
+2026-01-13,Cooking Oil,Rawalpindi,8,20800
+2026-01-14,Milk Carton,Lahore,6,1740
+2026-01-15,Tea Pack,Peshawar,1,850
+2026-01-15,Soap,Lahore,2,240
+2026-01-15,Tea Pack,Islamabad,8,6800
+2026-01-15,Biscuits,Lahore,2,120
+2026-01-16,Sugar 1kg,Lahore,7,1120
+2026-01-16,Tea Pack,Islamabad,12,10200
+2026-01-16,Biscuits,Peshawar,10,600
+2026-01-16,Soap,Lahore,2,240
+2026-01-17,Rice 5kg,Lahore,7,13300
+2026-01-17,Tea Pack,Islamabad,11,9350
+2026-01-18,Cooking Oil,Rawalpindi,4,10400
+2026-01-18,Rice 5kg,Peshawar,7,13300
+2026-01-19,Rice 5kg,Peshawar,9,17100
+2026-01-19,Flour 10kg,Rawalpindi,1,1350
+2026-01-20,Cooking Oil,Islamabad,3,7800
+2026-01-21,Cooking Oil,Lahore,9,23400
+2026-01-21,Rice 5kg,Islamabad,2,3800
+2026-01-21,Cooking Oil,Islamabad,9,23400
+2026-01-22,Rice 5kg,Rawalpindi,11,20900
+2026-01-23,Rice 5kg,Rawalpindi,9,17100
+2026-01-23,Biscuits,Islamabad,4,240
+2026-01-23,Tea Pack,Rawalpindi,11,9350
+2026-01-23,Cooking Oil,Islamabad,9,23400
+2026-01-24,Tea Pack,Rawalpindi,2,1700
+2026-01-25,Flour 10kg,Islamabad,3,4050
+2026-01-25,Milk Carton,Rawalpindi,4,1160
+2026-01-25,Cooking Oil,Islamabad,11,28600
+2026-01-26,Biscuits,Islamabad,7,420
+2026-01-26,Tea Pack,Rawalpindi,12,10200
+2026-01-26,Rice 5kg,Rawalpindi,1,1900
+2026-01-26,Sugar 1kg,Rawalpindi,7,1120
+2026-01-27,Biscuits,Rawalpindi,5,300
+2026-01-27,Flour 10kg,Rawalpindi,6,8100
+2026-01-27,Sugar 1kg,Peshawar,8,1280
+2026-01-28,Milk Carton,Rawalpindi,5,1450
+2026-01-28,Rice 5kg,Lahore,6,11400
+2026-01-28,Milk Carton,Lahore,1,290
+2026-01-28,Milk Carton,Rawalpindi,2,580
+2026-01-29,Soap,Rawalpindi,11,1320
+2026-01-29,Cooking Oil,Islamabad,8,20800
+2026-01-29,Tea Pack,Islamabad,7,5950
+2026-01-30,Tea Pack,Peshawar,4,3400
+2026-01-31,Flour 10kg,Peshawar,7,9450
+2026-02-01,Biscuits,Islamabad,10,600
+2026-02-01,Flour 10kg,Rawalpindi,7,9450
+2026-02-02,Cooking Oil,Islamabad,12,31200
+2026-02-03,Cooking Oil,Rawalpindi,10,26000
+2026-02-03,Cooking Oil,Islamabad,2,5200
+2026-02-04,Milk Carton,Rawalpindi,2,580
+2026-02-05,Flour 10kg,Rawalpindi,8,10800
+2026-02-05,Flour 10kg,Islamabad,7,9450
+2026-02-05,Biscuits,Lahore,12,720
+2026-02-05,Biscuits,Rawalpindi,6,360
+2026-02-06,Tea Pack,Lahore,2,1700
+2026-02-06,Milk Carton,Lahore,5,1450
+2026-02-06,Cooking Oil,Islamabad,2,5200
+2026-02-06,Flour 10kg,Rawalpindi,11,14850
+2026-02-07,Cooking Oil,Islamabad,1,2600
+2026-02-07,Tea Pack,Rawalpindi,1,850
+2026-02-07,Sugar 1kg,Lahore,6,960
+2026-02-07,Sugar 1kg,Rawalpindi,6,960
+2026-02-08,Sugar 1kg,Lahore,9,1440
+2026-02-08,Sugar 1kg,Peshawar,5,800
+2026-02-08,Rice 5kg,Lahore,4,7600
+2026-02-09,Milk Carton,Islamabad,4,1160
+2026-02-09,Rice 5kg,Rawalpindi,1,1900
+2026-02-09,Milk Carton,Islamabad,4,1160
+2026-02-09,Biscuits,Islamabad,2,120
+2026-02-10,Cooking Oil,Islamabad,7,18200
+2026-02-10,Sugar 1kg,Rawalpindi,4,640
+2026-02-10,Tea Pack,Islamabad,2,1700
+2026-02-10,Tea Pack,Rawalpindi,6,5100
+2026-02-11,Biscuits,Islamabad,12,720
+2026-02-11,Soap,Islamabad,2,240
+2026-02-12,Tea Pack,Lahore,9,7650
+2026-02-13,Cooking Oil,Islamabad,2,5200
+2026-02-13,Biscuits,Lahore,12,720
+2026-02-14,Cooking Oil,Lahore,4,10400
+2026-02-14,Cooking Oil,Islamabad,2,5200
+2026-02-14,Flour 10kg,Islamabad,3,4050
+2026-02-15,Biscuits,Islamabad,11,660
+2026-02-16,Biscuits,Islamabad,11,660
+2026-02-16,Sugar 1kg,Peshawar,7,1120
+2026-02-17,Milk Carton,Rawalpindi,11,3190
+2026-02-18,Rice 5kg,Lahore,10,19000
+2026-02-18,Biscuits,Rawalpindi,4,240
+2026-02-19,Tea Pack,Islamabad,5,4250
+2026-02-19,Cooking Oil,Rawalpindi,7,18200
+2026-02-20,Biscuits,Rawalpindi,4,240
+2026-02-20,Biscuits,Islamabad,11,660
+2026-02-20,Tea Pack,Rawalpindi,4,3400
+2026-02-21,Flour 10kg,Lahore,4,5400
+2026-02-21,Rice 5kg,Islamabad,7,13300
+2026-02-21,Rice 5kg,Rawalpindi,10,19000
+2026-02-21,Rice 5kg,Rawalpindi,3,5700
+2026-02-22,Biscuits,Rawalpindi,9,540
+2026-02-22,Flour 10kg,Rawalpindi,4,5400
+2026-02-22,Soap,Peshawar,3,360
+2026-02-22,Sugar 1kg,Lahore,10,1600
+2026-02-23,Tea Pack,Islamabad,7,5950
+2026-02-23,Biscuits,Islamabad,7,420
+2026-02-24,Sugar 1kg,Peshawar,12,1920
+2026-02-24,Soap,Peshawar,2,240
+2026-02-25,Rice 5kg,Lahore,5,9500
+2026-02-26,Sugar 1kg,Rawalpindi,7,1120
+2026-02-26,Flour 10kg,Islamabad,11,14850
+2026-02-27,Biscuits,Islamabad,4,240
+2026-02-28,Tea Pack,Lahore,7,5950
+2026-02-28,Soap,Peshawar,3,360
+2026-02-28,Tea Pack,Islamabad,7,5950
+2026-03-01,Rice 5kg,Rawalpindi,10,19000
+2026-03-02,Rice 5kg,Islamabad,8,15200
+2026-03-02,Sugar 1kg,Lahore,8,1280
+2026-03-02,Tea Pack,Peshawar,7,5950
+2026-03-03,Soap,Rawalpindi,3,360
+2026-03-03,Milk Carton,Lahore,7,2030
+2026-03-03,Sugar 1kg,Lahore,4,640
+2026-03-03,Cooking Oil,Lahore,1,2600
+2026-03-04,Cooking Oil,Peshawar,8,20800
+2026-03-04,Milk Carton,Islamabad,6,1740
+2026-03-04,Sugar 1kg,Islamabad,8,1280
+2026-03-04,Sugar 1kg,Peshawar,7,1120
+2026-03-05,Tea Pack,Islamabad,11,9350
+2026-03-05,Tea Pack,Rawalpindi,6,5100
+2026-03-05,Flour 10kg,Islamabad,3,4050
+2026-03-06,Tea Pack,Islamabad,1,850
+2026-03-07,Rice 5kg,Lahore,2,3800
+2026-03-07,Cooking Oil,Rawalpindi,12,31200
+2026-03-07,Sugar 1kg,Lahore,5,800
+2026-03-08,Rice 5kg,Peshawar,1,1900
+2026-03-08,Tea Pack,Rawalpindi,3,2550
+2026-03-09,Milk Carton,Islamabad,5,1450
+2026-03-09,Flour 10kg,Rawalpindi,6,8100
+2026-03-09,Sugar 1kg,Islamabad,5,800
+2026-03-10,Sugar 1kg,Islamabad,12,1920
+2026-03-10,Sugar 1kg,Peshawar,4,640
+2026-03-10,Rice 5kg,Islamabad,3,5700
+2026-03-11,Rice 5kg,Rawalpindi,4,7600
+2026-03-11,Biscuits,Rawalpindi,2,120
+2026-03-11,Biscuits,Rawalpindi,8,480
+2026-03-12,Biscuits,Rawalpindi,10,600
+2026-03-13,Cooking Oil,Lahore,11,28600
+2026-03-13,Soap,Lahore,9,1080
+2026-03-14,Tea Pack,Islamabad,12,10200
+2026-03-15,Biscuits,Rawalpindi,10,600
+2026-03-15,Flour 10kg,Rawalpindi,11,14850
+2026-03-16,Tea Pack,Lahore,8,6800
+2026-03-17,Soap,Rawalpindi,6,720
+2026-03-17,Milk Carton,Rawalpindi,2,580
+2026-03-17,Tea Pack,Islamabad,3,2550
+2026-03-18,Biscuits,Rawalpindi,1,60
+2026-03-18,Milk Carton,Islamabad,11,3190
+2026-03-19,Cooking Oil,Rawalpindi,11,28600
+2026-03-20,Cooking Oil,Islamabad,5,13000
+2026-03-20,Biscuits,Peshawar,6,360
+2026-03-20,Soap,Islamabad,12,1440
+2026-03-20,Milk Carton,Lahore,10,2900
+2026-03-21,Flour 10kg,Peshawar,3,4050
+2026-03-22,Cooking Oil,Rawalpindi,8,20800
+2026-03-22,Cooking Oil,Islamabad,11,28600
+2026-03-23,Sugar 1kg,Lahore,7,1120
+2026-03-24,Rice 5kg,Islamabad,5,9500
+2026-03-25,Cooking Oil,Islamabad,6,15600
+2026-03-26,Sugar 1kg,Lahore,4,640
+2026-03-26,Soap,Rawalpindi,12,1440
+2026-03-26,Tea Pack,Rawalpindi,8,6800
+2026-03-26,Flour 10kg,Lahore,12,16200
+2026-03-27,Biscuits,Islamabad,4,240
+2026-03-27,Flour 10kg,Rawalpindi,8,10800
+2026-03-27,Sugar 1kg,Peshawar,12,1920
+2026-03-27,Cooking Oil,Rawalpindi,9,23400
+2026-03-28,Biscuits,Lahore,12,720
+2026-03-28,Milk Carton,Lahore,6,1740
+2026-03-28,Milk Carton,Islamabad,11,3190
+2026-03-29,Tea Pack,Lahore,10,8500
+2026-03-30,Rice 5kg,Rawalpindi,1,1900
+2026-03-30,Milk Carton,Rawalpindi,5,1450
+2026-03-30,Milk Carton,Rawalpindi,7,2030
+2026-03-31,Rice 5kg,Islamabad,11,20900
+2026-03-31,Tea Pack,Peshawar,11,9350
+2026-04-01,Sugar 1kg,Islamabad,5,800
+2026-04-01,Soap,Rawalpindi,7,840
+2026-04-02,Rice 5kg,Rawalpindi,6,11400
+2026-04-02,Milk Carton,Peshawar,3,870
+2026-04-02,Rice 5kg,Peshawar,9,17100
+2026-04-03,Biscuits,Rawalpindi,12,720
+2026-04-03,Milk Carton,Rawalpindi,6,1740
+2026-04-03,Milk Carton,Rawalpindi,1,290
+2026-04-03,Milk Carton,Islamabad,2,580
+2026-04-04,Tea Pack,Rawalpindi,8,6800
+2026-04-05,Soap,Lahore,5,600
+2026-04-05,Biscuits,Lahore,6,360
+2026-04-05,Flour 10kg,Islamabad,12,16200
+2026-04-05,Cooking Oil,Lahore,10,26000
+2026-04-06,Biscuits,Lahore,8,480
+2026-04-07,Tea Pack,Rawalpindi,4,3400
+2026-04-07,Cooking Oil,Rawalpindi,11,28600
+2026-04-08,Rice 5kg,Peshawar,12,22800
+2026-04-08,Sugar 1kg,Islamabad,9,1440
+2026-04-08,Milk Carton,Lahore,2,580
+2026-04-08,Rice 5kg,Peshawar,4,7600
+2026-04-09,Sugar 1kg,Rawalpindi,7,1120
+2026-04-09,Soap,Peshawar,4,480
+2026-04-09,Sugar 1kg,Islamabad,8,1280
+2026-04-09,Sugar 1kg,Peshawar,10,1600
+2026-04-10,Sugar 1kg,Islamabad,1,160
+2026-04-10,Cooking Oil,Peshawar,10,26000
+2026-04-11,Rice 5kg,Lahore,9,17100
+2026-04-11,Tea Pack,Rawalpindi,9,7650
+2026-04-12,Sugar 1kg,Lahore,3,480
+2026-04-12,Soap,Rawalpindi,3,360
+2026-04-13,Tea Pack,Islamabad,7,5950
+2026-04-13,Rice 5kg,Lahore,2,3800
+2026-04-13,Sugar 1kg,Islamabad,12,1920
+2026-04-14,Sugar 1kg,Peshawar,4,640
+2026-04-14,Tea Pack,Rawalpindi,10,8500
+2026-04-15,Tea Pack,Islamabad,5,4250
+2026-04-15,Rice 5kg,Islamabad,8,15200
+2026-04-15,Cooking Oil,Islamabad,2,5200
+2026-04-15,Soap,Rawalpindi,3,360
+2026-04-16,Milk Carton,Rawalpindi,7,2030
+2026-04-16,Tea Pack,Islamabad,4,3400
+2026-04-17,Flour 10kg,Rawalpindi,5,6750
+2026-04-17,Cooking Oil,Rawalpindi,3,7800
+2026-04-17,Flour 10kg,Lahore,3,4050
+2026-04-17,Biscuits,Islamabad,8,480
+2026-04-18,Biscuits,Islamabad,10,600
+2026-04-18,Tea Pack,Rawalpindi,2,1700
+2026-04-19,Soap,Islamabad,2,240
+2026-04-20,Soap,Lahore,11,1320
+2026-04-20,Rice 5kg,Lahore,1,1900
+2026-04-20,Milk Carton,Peshawar,9,2610
+2026-04-21,Soap,Islamabad,10,1200
+2026-04-21,Rice 5kg,Rawalpindi,11,20900
+2026-04-21,Soap,Islamabad,6,720
+2026-04-21,Milk Carton,Islamabad,3,870
+2026-04-22,Flour 10kg,Peshawar,2,2700
+2026-04-22,Rice 5kg,Islamabad,10,19000
+2026-04-23,Flour 10kg,Rawalpindi,6,8100
+2026-04-23,Milk Carton,Rawalpindi,11,3190
+2026-04-23,Flour 10kg,Islamabad,7,9450
+2026-04-23,Flour 10kg,Rawalpindi,1,1350
+2026-04-24,Rice 5kg,Rawalpindi,5,9500
+2026-04-24,Biscuits,Rawalpindi,3,180
+2026-04-24,Cooking Oil,Lahore,4,10400
+2026-04-25,Sugar 1kg,Rawalpindi,5,800
+2026-04-25,Flour 10kg,Lahore,2,2700
+2026-04-26,Sugar 1kg,Peshawar,9,1440
+2026-04-27,Soap,Islamabad,4,480
+2026-04-27,Soap,Lahore,7,840
+2026-04-28,Sugar 1kg,Rawalpindi,5,800
+2026-04-28,Cooking Oil,Lahore,1,2600
+2026-04-29,Cooking Oil,Rawalpindi,8,20800
+2026-04-29,Milk Carton,Rawalpindi,11,3190
+2026-04-30,Soap,Rawalpindi,6,720
+2026-05-01,Biscuits,Lahore,1,60
+2026-05-01,Sugar 1kg,Rawalpindi,3,480
+2026-05-02,Rice 5kg,Islamabad,8,15200
+2026-05-02,Rice 5kg,Lahore,8,15200
+2026-05-02,Rice 5kg,Rawalpindi,8,15200
+2026-05-03,Soap,Lahore,9,1080
+2026-05-03,Sugar 1kg,Rawalpindi,8,1280
+2026-05-03,Rice 5kg,Lahore,9,17100
+2026-05-04,Milk Carton,Rawalpindi,7,2030
+2026-05-05,Soap,Peshawar,6,720
+2026-05-05,Sugar 1kg,Rawalpindi,6,960
+2026-05-05,Tea Pack,Lahore,11,9350
+2026-05-05,Milk Carton,Islamabad,6,1740
+2026-05-06,Sugar 1kg,Islamabad,10,1600
+2026-05-06,Flour 10kg,Lahore,2,2700
+2026-05-06,Rice 5kg,Rawalpindi,3,5700
+2026-05-07,Flour 10kg,Lahore,10,13500
+2026-05-07,Rice 5kg,Rawalpindi,2,3800
+2026-05-07,Soap,Islamabad,5,600
+2026-05-07,Soap,Lahore,8,960
+2026-05-08,Biscuits,Rawalpindi,11,660
+2026-05-09,Tea Pack,Rawalpindi,2,1700
+2026-05-09,Milk Carton,Peshawar,4,1160
+2026-05-09,Soap,Islamabad,10,1200
+2026-05-10,Biscuits,Islamabad,11,660
+2026-05-10,Biscuits,Lahore,2,120
+2026-05-10,Flour 10kg,Lahore,1,1350
+2026-05-11,Milk Carton,Lahore,11,3190
+2026-05-11,Flour 10kg,Islamabad,9,12150
+2026-05-12,Cooking Oil,Islamabad,1,2600
+2026-05-13,Flour 10kg,Islamabad,6,8100
+2026-05-14,Cooking Oil,Islamabad,11,28600
+2026-05-14,Milk Carton,Peshawar,3,870
+2026-05-15,Tea Pack,Rawalpindi,5,4250
+2026-05-15,Sugar 1kg,Peshawar,10,1600
+2026-05-15,Cooking Oil,Islamabad,11,28600
+2026-05-15,Biscuits,Peshawar,4,240
+2026-05-16,Rice 5kg,Islamabad,12,22800
+2026-05-16,Biscuits,Peshawar,9,540
+2026-05-16,Sugar 1kg,Islamabad,9,1440
+2026-05-17,Sugar 1kg,Islamabad,3,480
+2026-05-17,Flour 10kg,Islamabad,10,13500
+2026-05-17,Milk Carton,Rawalpindi,3,870
+2026-05-17,Soap,Rawalpindi,2,240
+2026-05-18,Milk Carton,Rawalpindi,7,2030
+2026-05-18,Rice 5kg,Rawalpindi,6,11400
+2026-05-18,Flour 10kg,Islamabad,8,10800
+2026-05-19,Biscuits,Peshawar,11,660
+2026-05-19,Sugar 1kg,Rawalpindi,6,960
+2026-05-19,Flour 10kg,Peshawar,12,16200
+2026-05-20,Soap,Rawalpindi,1,120
+2026-05-21,Tea Pack,Rawalpindi,11,9350
+2026-05-22,Tea Pack,Islamabad,11,9350
+2026-05-23,Rice 5kg,Rawalpindi,7,13300
+2026-05-23,Rice 5kg,Peshawar,9,17100
+2026-05-23,Sugar 1kg,Peshawar,1,160
+2026-05-24,Cooking Oil,Rawalpindi,4,10400
+2026-05-24,Milk Carton,Islamabad,11,3190
+2026-05-25,Cooking Oil,Peshawar,10,26000
+2026-05-26,Flour 10kg,Rawalpindi,9,12150
+2026-05-27,Rice 5kg,Islamabad,1,1900
+2026-05-28,Sugar 1kg,Islamabad,6,960
+2026-05-28,Milk Carton,Rawalpindi,6,1740
+2026-05-28,Sugar 1kg,Islamabad,3,480
+2026-05-28,Cooking Oil,Islamabad,3,7800
+2026-05-29,Biscuits,Lahore,7,420
+2026-05-30,Tea Pack,Peshawar,7,5950
+2026-05-31,Tea Pack,Rawalpindi,6,5100
+2026-06-01,Soap,Lahore,7,840
+2026-06-01,Tea Pack,Rawalpindi,11,9350
+2026-06-01,Tea Pack,Rawalpindi,1,850
+2026-06-01,Cooking Oil,Rawalpindi,5,13000
+2026-06-02,Milk Carton,Lahore,11,3190
+2026-06-03,Biscuits,Rawalpindi,4,240
+2026-06-04,Milk Carton,Islamabad,2,580
+2026-06-04,Sugar 1kg,Rawalpindi,10,1600
+2026-06-04,Sugar 1kg,Rawalpindi,11,1760
+2026-06-04,Rice 5kg,Islamabad,6,11400
+2026-06-05,Soap,Rawalpindi,3,360
+2026-06-05,Flour 10kg,Rawalpindi,11,14850
+2026-06-06,Rice 5kg,Rawalpindi,12,22800
+2026-06-06,Tea Pack,Islamabad,7,5950
+2026-06-06,Milk Carton,Islamabad,6,1740
+2026-06-06,Milk Carton,Islamabad,4,1160
+2026-06-07,Cooking Oil,Rawalpindi,3,7800
+2026-06-07,Tea Pack,Rawalpindi,5,4250
+2026-06-07,Biscuits,Islamabad,5,300
+2026-06-07,Biscuits,Rawalpindi,10,600
+2026-06-08,Sugar 1kg,Islamabad,3,480
+2026-06-08,Rice 5kg,Peshawar,12,22800
+2026-06-08,Rice 5kg,Rawalpindi,12,22800
+2026-06-08,Milk Carton,Islamabad,4,1160
+2026-06-09,Milk Carton,Rawalpindi,3,870
+2026-06-09,Flour 10kg,Islamabad,3,4050
+2026-06-09,Rice 5kg,Lahore,3,5700
+2026-06-10,Sugar 1kg,Lahore,11,1760
+2026-06-10,Cooking Oil,Rawalpindi,7,18200
+2026-06-11,Rice 5kg,Rawalpindi,6,11400
+2026-06-11,Milk Carton,Lahore,12,3480
+2026-06-12,Tea Pack,Islamabad,5,4250
+2026-06-12,Milk Carton,Islamabad,3,870
+2026-06-12,Tea Pack,Islamabad,10,8500
+2026-06-12,Rice 5kg,Islamabad,7,13300
+2026-06-13,Flour 10kg,Islamabad,5,6750
+2026-06-14,Milk Carton,Lahore,9,2610
+2026-06-14,Soap,Islamabad,9,1080
+2026-06-14,Rice 5kg,Lahore,5,9500
+2026-06-14,Tea Pack,Rawalpindi,12,10200
+2026-06-15,Biscuits,Rawalpindi,6,360
+2026-06-15,Tea Pack,Islamabad,4,3400
+2026-06-15,Flour 10kg,Rawalpindi,11,14850
+2026-06-16,Milk Carton,Islamabad,6,1740
+2026-06-17,Tea Pack,Rawalpindi,6,5100
+2026-06-17,Sugar 1kg,Rawalpindi,8,1280
+2026-06-17,Biscuits,Lahore,1,60
+2026-06-18,Biscuits,Rawalpindi,5,300
+2026-06-18,Sugar 1kg,Rawalpindi,12,1920
+2026-06-18,Tea Pack,Rawalpindi,6,5100
+2026-06-18,Rice 5kg,Rawalpindi,7,13300
+2026-06-19,Cooking Oil,Islamabad,2,5200
+2026-06-19,Soap,Peshawar,10,1200
+2026-06-19,Soap,Lahore,7,840
+2026-06-20,Cooking Oil,Islamabad,6,15600
+2026-06-20,Tea Pack,Islamabad,4,3400
+2026-06-20,Tea Pack,Lahore,5,4250
+2026-06-21,Tea Pack,Islamabad,8,6800
+2026-06-21,Milk Carton,Rawalpindi,2,580
+2026-06-22,Biscuits,Islamabad,2,120
+2026-06-23,Milk Carton,Rawalpindi,1,290
+2026-06-23,Soap,Islamabad,4,480
+2026-06-23,Milk Carton,Islamabad,10,2900
+2026-06-23,Flour 10kg,Lahore,5,6750
+2026-06-24,Rice 5kg,Islamabad,1,1900
+2026-06-24,Sugar 1kg,Islamabad,10,1600
+2026-06-24,Soap,Rawalpindi,3,360
+2026-06-24,Flour 10kg,Peshawar,12,16200
+2026-06-25,Flour 10kg,Islamabad,8,10800
+2026-06-26,Cooking Oil,Rawalpindi,2,5200
+2026-06-27,Biscuits,Rawalpindi,5,300
+2026-06-27,Milk Carton,Islamabad,12,3480
+2026-06-27,Biscuits,Lahore,2,120
+2026-06-27,Tea Pack,Rawalpindi,4,3400
+2026-06-28,Flour 10kg,Islamabad,5,6750
+2026-06-28,Milk Carton,Peshawar,2,580
+2026-06-28,Milk Carton,Lahore,3,870
+2026-06-29,Sugar 1kg,Lahore,7,1120
+2026-06-29,Tea Pack,Peshawar,140,119000
+2026-06-29,Tea Pack,Rawalpindi,11,9350
+2026-06-30,Tea Pack,Islamabad,3,2550
+2026-06-30,Milk Carton,Rawalpindi,12,3480
+2026-06-30,Milk Carton,Rawalpindi,11,3190
+2026-07-01,Tea Pack,Islamabad,9,7650
+2026-07-01,Sugar 1kg,Islamabad,5,800
+2026-07-01,Sugar 1kg,Rawalpindi,11,1760
+2026-07-01,Sugar 1kg,Islamabad,12,1920
+2026-07-02,Flour 10kg,Rawalpindi,5,6750
+2026-07-02,Tea Pack,Lahore,11,9350
+2026-07-03,Milk Carton,Peshawar,8,2320
+2026-07-03,Rice 5kg,Rawalpindi,11,20900
+2026-07-04,Sugar 1kg,Rawalpindi,5,800
+2026-07-05,Rice 5kg,Islamabad,10,19000
+2026-07-06,Tea Pack,Lahore,3,2550
+2026-07-06,Milk Carton,Rawalpindi,10,2900
+2026-07-06,Cooking Oil,Lahore,2,5200
+2026-07-06,Rice 5kg,Islamabad,3,5700
+2026-07-07,Cooking Oil,Islamabad,4,10400
+2026-07-07,Flour 10kg,Lahore,9,12150
+2026-07-07,Flour 10kg,Peshawar,4,5400
+2026-07-08,Sugar 1kg,Islamabad,7,1120
+2026-07-08,Biscuits,Rawalpindi,4,240
+2026-07-08,Flour 10kg,Islamabad,12,16200
+2026-07-08,Sugar 1kg,Rawalpindi,12,1920
+2026-07-09,Tea Pack,Rawalpindi,8,6800
+2026-07-10,Biscuits,Lahore,1,60
+2026-07-10,Milk Carton,Rawalpindi,7,2030
+2026-07-10,Soap,Rawalpindi,3,360
+2026-07-11,Biscuits,Peshawar,9,540
+2026-07-11,Tea Pack,Peshawar,6,5100
+2026-07-12,Flour 10kg,Islamabad,6,8100
+2026-07-12,Soap,Rawalpindi,10,1200
+2026-07-12,Soap,Rawalpindi,1,120
+2026-07-13,Sugar 1kg,Rawalpindi,12,1920
+2026-07-13,Cooking Oil,Islamabad,11,28600
+2026-07-14,Tea Pack,Rawalpindi,2,1700
+2026-07-14,Sugar 1kg,Lahore,6,960
+2026-07-14,Soap,Rawalpindi,5,600
+2026-07-14,Tea Pack,Islamabad,3,2550
+2026-07-15,Biscuits,Peshawar,2,120
+2026-07-15,Tea Pack,Lahore,8,6800
+2026-07-15,Cooking Oil,Lahore,9,23400
+2026-07-15,Flour 10kg,Rawalpindi,11,14850
+2026-07-16,Milk Carton,Lahore,6,1740
+2026-07-16,Sugar 1kg,Rawalpindi,12,1920
+2026-07-17,Rice 5kg,Rawalpindi,10,19000
+2026-07-18,Tea Pack,Lahore,2,1700
+2026-07-18,Flour 10kg,Rawalpindi,8,10800
+2026-07-19,Tea Pack,Lahore,6,5100
+2026-07-19,Soap,Lahore,2,240
+2026-07-19,Cooking Oil,Islamabad,6,15600
+2026-07-19,Biscuits,Rawalpindi,1,60
+2026-07-20,Milk Carton,Peshawar,7,2030
+2026-07-21,Tea Pack,Islamabad,5,4250
+2026-07-21,Biscuits,Lahore,11,660
+2026-07-21,Biscuits,Islamabad,5,300
+2026-07-21,Soap,Islamabad,4,480
+2026-07-22,Tea Pack,Rawalpindi,9,7650
+2026-07-22,Milk Carton,Rawalpindi,7,2030
+2026-07-22,Biscuits,Rawalpindi,11,660
+2026-07-22,Sugar 1kg,Islamabad,5,800
+2026-07-23,Sugar 1kg,Rawalpindi,11,1760
+2026-07-23,Flour 10kg,Lahore,1,1350
+2026-07-24,Milk Carton,Islamabad,2,580
+2026-07-24,Flour 10kg,Rawalpindi,1,1350
+2026-07-25,Cooking Oil,Rawalpindi,2,5200
+2026-07-25,Flour 10kg,Peshawar,1,1350
+2026-07-26,Soap,Islamabad,11,1320
+2026-07-26,Cooking Oil,Rawalpindi,2,5200
+2026-07-27,Soap,Rawalpindi,2,240
+2026-07-27,Tea Pack,Lahore,6,5100
+2026-07-27,Soap,Islamabad,7,840
+2026-07-27,Cooking Oil,Islamabad,10,26000
+2026-07-28,Sugar 1kg,Islamabad,8,1280
+2026-07-28,Milk Carton,Rawalpindi,3,870
+2026-07-29,Flour 10kg,Rawalpindi,4,5400
+2026-07-29,Cooking Oil,Islamabad,1,2600
+2026-07-30,Biscuits,Rawalpindi,12,720
+2026-07-30,Cooking Oil,Lahore,7,18200
+2026-07-30,Rice 5kg,Lahore,7,13300
+2026-07-31,Rice 5kg,Rawalpindi,1,1900
+2026-08-01,Cooking Oil,Islamabad,9,23400
+2026-08-02,Flour 10kg,Islamabad,7,9450
+2026-08-02,Milk Carton,Peshawar,1,290
+2026-08-03,Flour 10kg,Rawalpindi,10,13500
+2026-08-03,Soap,Rawalpindi,2,240
+2026-08-03,Flour 10kg,Rawalpindi,11,14850
+2026-08-03,Soap,Islamabad,1,120
+2026-08-04,Flour 10kg,Rawalpindi,11,14850
+2026-08-04,Biscuits,Rawalpindi,6,360
+2026-08-04,Flour 10kg,Rawalpindi,12,16200
+2026-08-05,Tea Pack,Rawalpindi,7,5950
+2026-08-05,Tea Pack,Islamabad,3,2550
+2026-08-05,Rice 5kg,Lahore,2,3800
+2026-08-06,Flour 10kg,Rawalpindi,12,16200
+2026-08-06,Biscuits,Rawalpindi,3,180
+2026-08-06,Cooking Oil,Islamabad,3,7800
+2026-08-07,Rice 5kg,Rawalpindi,4,7600
+2026-08-07,Soap,Islamabad,4,480
+2026-08-07,Flour 10kg,Rawalpindi,7,9450
+2026-08-07,Soap,Rawalpindi,4,480
+2026-08-08,Biscuits,Rawalpindi,1,60
+2026-08-08,Cooking Oil,Rawalpindi,12,31200
+2026-08-08,Milk Carton,Islamabad,5,1450
+2026-08-09,Flour 10kg,Lahore,10,13500
+2026-08-09,Sugar 1kg,Rawalpindi,9,1440
+2026-08-09,Sugar 1kg,Islamabad,10,1600
+2026-08-10,Sugar 1kg,Rawalpindi,3,480
+2026-08-11,Flour 10kg,Rawalpindi,5,6750
+2026-08-11,Rice 5kg,Islamabad,7,13300
+2026-08-11,Biscuits,Rawalpindi,11,660
+2026-08-12,Soap,Islamabad,5,600
+2026-08-12,Biscuits,Islamabad,12,720
+2026-08-13,Tea Pack,Peshawar,8,6800
+2026-08-14,Rice 5kg,Islamabad,2,3800
+2026-08-14,Biscuits,Rawalpindi,9,540
+2026-08-14,Biscuits,Rawalpindi,5,300
+2026-08-15,Milk Carton,Rawalpindi,10,2900
+2026-08-16,Milk Carton,Rawalpindi,1,290
+2026-08-16,Cooking Oil,Lahore,1,2600
+2026-08-16,Flour 10kg,Islamabad,11,14850
+2026-08-17,Biscuits,Islamabad,8,480
+2026-08-17,Cooking Oil,Lahore,12,31200
+2026-08-17,Tea Pack,Lahore,12,10200
+2026-08-17,Sugar 1kg,Islamabad,4,640
+2026-08-18,Tea Pack,Islamabad,6,5100
+2026-08-18,Rice 5kg,Lahore,11,20900
+2026-08-18,Rice 5kg,Rawalpindi,3,5700
+2026-08-19,Rice 5kg,Islamabad,8,15200
+2026-08-20,Soap,Lahore,4,480
+2026-08-21,Tea Pack,Islamabad,6,5100
+2026-08-21,Soap,Islamabad,1,120
+2026-08-21,Milk Carton,Peshawar,1,290
+2026-08-21,Tea Pack,Rawalpindi,4,3400
+2026-08-22,Rice 5kg,Islamabad,7,13300
+2026-08-23,Milk Carton,Islamabad,2,580
+2026-08-23,Rice 5kg,Islamabad,7,13300
+2026-08-23,Cooking Oil,Rawalpindi,8,20800
+2026-08-23,Biscuits,Rawalpindi,2,120
+2026-08-24,Rice 5kg,Islamabad,2,3800
+2026-08-24,Flour 10kg,Islamabad,1,1350
+2026-08-24,Flour 10kg,Lahore,11,14850
+2026-08-24,Tea Pack,Rawalpindi,6,5100
+2026-08-25,Rice 5kg,Rawalpindi,6,11400
+2026-08-25,Soap,Islamabad,10,1200
+2026-08-25,Soap,Islamabad,8,960
+2026-08-26,Biscuits,Islamabad,5,300
+2026-08-26,Flour 10kg,Rawalpindi,11,14850
+2026-08-27,Tea Pack,Rawalpindi,1,850
+2026-08-28,Tea Pack,Rawalpindi,12,10200
+2026-08-28,Milk Carton,Peshawar,10,2900
+2026-08-28,Cooking Oil,Lahore,4,10400
+2026-08-29,Sugar 1kg,Islamabad,8,1280
+2026-08-29,Flour 10kg,Rawalpindi,6,8100
+2026-08-29,Biscuits,Rawalpindi,1,60
+2026-08-30,Soap,Lahore,9,1080
+2026-08-31,Milk Carton,Rawalpindi,2,580
+2026-08-31,Flour 10kg,Islamabad,9,12150
+2026-08-31,Cooking Oil,Rawalpindi,8,20800
+2026-09-01,Tea Pack,Rawalpindi,3,2550
+2026-09-02,Rice 5kg,Lahore,5,9500
+2026-09-03,Milk Carton,Rawalpindi,3,870
+2026-09-03,Soap,Islamabad,11,1320
+2026-09-03,Biscuits,Islamabad,5,300
+2026-09-03,Sugar 1kg,Rawalpindi,3,480
+2026-09-04,Tea Pack,Islamabad,12,10200
+2026-09-04,Cooking Oil,Lahore,4,10400
+2026-09-05,Milk Carton,Peshawar,2,580
+2026-09-05,Biscuits,Rawalpindi,9,540
+2026-09-05,Milk Carton,Rawalpindi,7,2030
+2026-09-06,Rice 5kg,Islamabad,2,3800
+2026-09-07,Tea Pack,Lahore,8,6800
+2026-09-07,Soap,Rawalpindi,11,1320
+2026-09-08,Tea Pack,Islamabad,4,3400
+2026-09-08,Milk Carton,Islamabad,8,2320
+2026-09-08,Sugar 1kg,Islamabad,7,1120
+2026-09-09,Cooking Oil,Islamabad,4,10400
+2026-09-09,Tea Pack,Rawalpindi,11,9350
+2026-09-09,Cooking Oil,Islamabad,2,5200
+2026-09-10,Flour 10kg,Rawalpindi,8,10800
+2026-09-10,Sugar 1kg,Peshawar,9,1440
+2026-09-10,Biscuits,Peshawar,7,420
+2026-09-10,Milk Carton,Islamabad,7,2030
+2026-09-11,Soap,Islamabad,11,1320
+2026-09-12,Flour 10kg,Islamabad,6,8100
+2026-09-12,Biscuits,Rawalpindi,10,600
+2026-09-13,Rice 5kg,Lahore,7,13300
+2026-09-13,Flour 10kg,Rawalpindi,9,12150
+2026-09-13,Tea Pack,Islamabad,7,5950
+2026-09-14,Tea Pack,Lahore,12,10200
+2026-09-14,Cooking Oil,Rawalpindi,11,28600
+2026-09-14,Soap,Islamabad,4,480
+2026-09-14,Biscuits,Rawalpindi,11,660
+2026-09-15,Cooking Oil,Islamabad,5,13000
+2026-09-15,Biscuits,Islamabad,7,420
+2026-09-16,Tea Pack,Islamabad,11,9350
+2026-09-16,Soap,Rawalpindi,6,720
+2026-09-17,Biscuits,Islamabad,1,60
+2026-09-17,Tea Pack,Rawalpindi,11,9350
+2026-09-17,Milk Carton,Lahore,5,1450
+2026-09-17,Tea Pack,Islamabad,8,6800
+2026-09-18,Cooking Oil,Rawalpindi,1,2600
+2026-09-18,Tea Pack,Rawalpindi,12,10200
+2026-09-18,Flour 10kg,Islamabad,6,8100
+2026-09-18,Soap,Rawalpindi,4,480
+2026-09-19,Rice 5kg,Lahore,12,22800
+2026-09-19,Milk Carton,Rawalpindi,8,2320
+2026-09-19,Biscuits,Lahore,3,180
+2026-09-20,Sugar 1kg,Lahore,10,1600
+2026-09-20,Cooking Oil,Rawalpindi,4,10400
+2026-09-20,Flour 10kg,Lahore,9,12150
+2026-09-21,Soap,Rawalpindi,4,480
+2026-09-21,Rice 5kg,Islamabad,8,15200
+2026-09-21,Milk Carton,Islamabad,5,1450
+2026-09-22,Flour 10kg,Rawalpindi,4,5400
+2026-09-22,Biscuits,Islamabad,10,600
+2026-09-23,Cooking Oil,Lahore,1,2600
+2026-09-23,Soap,Rawalpindi,11,1320
+2026-09-23,Tea Pack,Islamabad,7,5950
+2026-09-23,Tea Pack,Islamabad,8,6800
+2026-09-24,Milk Carton,Islamabad,8,2320
+2026-09-24,Flour 10kg,Rawalpindi,11,14850
+2026-09-25,Tea Pack,Islamabad,5,4250
+2026-09-25,Tea Pack,Rawalpindi,5,4250
+2026-09-25,Flour 10kg,Rawalpindi,6,8100
+2026-09-25,Sugar 1kg,Rawalpindi,3,480
+2026-09-26,Sugar 1kg,Lahore,2,320
+2026-09-26,Soap,Islamabad,5,600
+2026-09-26,Flour 10kg,Peshawar,12,16200
+2026-09-27,Flour 10kg,Peshawar,11,14850
+2026-09-27,Rice 5kg,Rawalpindi,4,7600
+2026-09-27,Tea Pack,Rawalpindi,7,5950
+2026-09-28,Flour 10kg,Peshawar,1,1350
+2026-09-28,Sugar 1kg,Islamabad,4,640
+2026-09-28,Milk Carton,Islamabad,2,580
+2026-09-29,Biscuits,Islamabad,8,480
+2026-09-30,Milk Carton,Lahore,7,2030
+2026-10-01,Biscuits,Rawalpindi,8,480
+2026-10-01,Flour 10kg,Rawalpindi,10,13500
+2026-10-02,Tea Pack,Islamabad,1,850
+2026-10-02,Sugar 1kg,Islamabad,9,1440
+2026-10-03,Milk Carton,Islamabad,11,3190
+2026-10-03,Tea Pack,Islamabad,7,5950
+2026-10-03,Rice 5kg,Rawalpindi,12,22800
+2026-10-03,Milk Carton,Islamabad,2,580
+2026-10-04,Cooking Oil,Lahore,9,23400
+2026-10-04,Sugar 1kg,Lahore,5,800
+2026-10-05,Cooking Oil,Rawalpindi,8,20800
+2026-10-05,Milk Carton,Lahore,1,290
+2026-10-05,Tea Pack,Peshawar,4,3400
+2026-10-05,Cooking Oil,Lahore,12,31200
+2026-10-06,Cooking Oil,Rawalpindi,6,15600
+2026-10-06,Milk Carton,Islamabad,6,1740
+2026-10-07,Flour 10kg,Lahore,11,14850
+2026-10-08,Flour 10kg,Islamabad,6,8100
+2026-10-08,Rice 5kg,Rawalpindi,4,7600
+2026-10-08,Milk Carton,Rawalpindi,11,3190
+2026-10-08,Cooking Oil,Lahore,11,28600
+2026-10-09,Sugar 1kg,Islamabad,1,160
+2026-10-10,Flour 10kg,Islamabad,1,1350
+2026-10-10,Rice 5kg,Peshawar,5,9500
+2026-10-10,Tea Pack,Lahore,4,3400
+2026-10-11,Sugar 1kg,Peshawar,8,1280
+2026-10-11,Rice 5kg,Rawalpindi,7,13300
+2026-10-11,Cooking Oil,Lahore,8,20800
+2026-10-12,Soap,Lahore,12,1440
+2026-10-13,Sugar 1kg,Lahore,9,1440
+2026-10-13,Soap,Rawalpindi,5,600
+2026-10-14,Milk Carton,Lahore,10,2900
+2026-10-14,Sugar 1kg,Rawalpindi,9,1440
+2026-10-14,Milk Carton,Rawalpindi,4,1160
+2026-10-14,Soap,Peshawar,3,360
+2026-10-15,Tea Pack,Lahore,7,5950
+2026-10-15,Tea Pack,Islamabad,3,2550
+2026-10-15,Biscuits,Islamabad,3,180
+2026-10-15,Tea Pack,Rawalpindi,6,5100
+2026-10-16,Biscuits,Lahore,2,120
+2026-10-16,Milk Carton,Peshawar,11,3190
+2026-10-17,Rice 5kg,Rawalpindi,11,20900
+2026-10-17,Soap,Rawalpindi,10,1200
+2026-10-18,Cooking Oil,Islamabad,7,18200
+2026-10-18,Soap,Rawalpindi,3,360
+2026-10-18,Cooking Oil,Lahore,8,20800
+2026-10-18,Soap,Islamabad,8,960
+2026-10-19,Rice 5kg,Rawalpindi,4,7600
+2026-10-19,Rice 5kg,Islamabad,12,22800
+2026-10-19,Milk Carton,Rawalpindi,1,290
+2026-10-20,Biscuits,Lahore,5,300
+2026-10-20,Biscuits,Rawalpindi,8,480
+2026-10-21,Cooking Oil,Peshawar,6,15600
+2026-10-21,Biscuits,Islamabad,3,180
+2026-10-21,Tea Pack,Islamabad,2,1700
+2026-10-22,Sugar 1kg,Rawalpindi,2,320
+2026-10-22,Soap,Lahore,4,480
+2026-10-22,Cooking Oil,Rawalpindi,10,26000
+2026-10-22,Milk Carton,Lahore,2,580
+2026-10-23,Milk Carton,Rawalpindi,12,3480
+2026-10-23,Rice 5kg,Peshawar,2,3800
+2026-10-24,Milk Carton,Rawalpindi,1,290
+2026-10-24,Tea Pack,Islamabad,3,2550
+2026-10-25,Flour 10kg,Islamabad,5,6750
+2026-10-25,Biscuits,Rawalpindi,12,720
+2026-10-26,Tea Pack,Rawalpindi,10,8500
+2026-10-26,Sugar 1kg,Rawalpindi,4,640
+2026-10-26,Flour 10kg,Peshawar,7,9450
+2026-10-26,Sugar 1kg,Islamabad,6,960
+2026-10-27,Sugar 1kg,Rawalpindi,9,1440
+2026-10-27,Flour 10kg,Peshawar,3,4050
+2026-10-27,Biscuits,Rawalpindi,9,540
+2026-10-28,Milk Carton,Rawalpindi,11,3190
+2026-10-28,Soap,Rawalpindi,3,360
+2026-10-29,Cooking Oil,Rawalpindi,5,13000
+2026-10-29,Tea Pack,Lahore,5,4250
+2026-10-30,Cooking Oil,Rawalpindi,10,26000
+2026-10-31,Cooking Oil,Islamabad,11,28600
+2026-10-31,Tea Pack,Lahore,8,6800
+2026-10-31,Milk Carton,Peshawar,8,2320
+2026-11-01,Cooking Oil,Rawalpindi,7,18200
+2026-11-01,Flour 10kg,Rawalpindi,12,16200
+2026-11-01,Milk Carton,Islamabad,5,1450
+2026-11-02,Rice 5kg,Rawalpindi,2,3800
+2026-11-02,Sugar 1kg,Peshawar,11,1760
+2026-11-03,Sugar 1kg,Islamabad,11,1760
+2026-11-03,Flour 10kg,Lahore,3,4050
+2026-11-04,Rice 5kg,Islamabad,4,7600
+2026-11-04,Sugar 1kg,Islamabad,9,1440
+2026-11-05,Sugar 1kg,Rawalpindi,1,160
+2026-11-05,Milk Carton,Rawalpindi,3,870
+2026-11-05,Sugar 1kg,Lahore,3,480
+2026-11-05,Cooking Oil,Lahore,9,23400
+2026-11-06,Sugar 1kg,Rawalpindi,9,1440
+2026-11-06,Sugar 1kg,Islamabad,8,1280
+2026-11-06,Sugar 1kg,Islamabad,5,800
+2026-11-06,Tea Pack,Lahore,7,5950
+2026-11-07,Biscuits,Lahore,12,720
+2026-11-07,Cooking Oil,Rawalpindi,10,26000
+2026-11-07,Milk Carton,Rawalpindi,6,1740
+2026-11-08,Cooking Oil,Lahore,3,7800
+2026-11-09,Milk Carton,Lahore,1,290
+2026-11-09,Cooking Oil,Islamabad,6,15600
+2026-11-09,Biscuits,Rawalpindi,8,480
+2026-11-10,Milk Carton,Lahore,12,3480
+2026-11-10,Rice 5kg,Islamabad,6,11400
+2026-11-10,Milk Carton,Rawalpindi,9,2610
+2026-11-11,Sugar 1kg,Rawalpindi,2,320
+2026-11-11,Cooking Oil,Peshawar,12,31200
+2026-11-11,Rice 5kg,Islamabad,1,1900
+2026-11-12,Soap,Rawalpindi,9,1080
+2026-11-12,Tea Pack,Peshawar,2,1700
+2026-11-13,Rice 5kg,Rawalpindi,4,7600
+2026-11-13,Tea Pack,Lahore,3,2550
+2026-11-13,Sugar 1kg,Lahore,3,480
+2026-11-13,Soap,Rawalpindi,8,960
+2026-11-14,Milk Carton,Lahore,5,1450
+2026-11-14,Rice 5kg,Rawalpindi,6,11400
+2026-11-15,Sugar 1kg,Islamabad,10,1600
+2026-11-15,Milk Carton,Lahore,11,3190
+2026-11-15,Biscuits,Rawalpindi,9,540
+2026-11-15,Milk Carton,Lahore,8,2320
+2026-11-16,Rice 5kg,Peshawar,11,20900
+2026-11-16,Biscuits,Islamabad,2,120
+2026-11-16,Tea Pack,Islamabad,5,4250
+2026-11-17,Biscuits,Islamabad,10,600
+2026-11-17,Milk Carton,Peshawar,8,2320
+2026-11-17,Tea Pack,Rawalpindi,7,5950
+2026-11-17,Milk Carton,Islamabad,12,3480
+2026-11-18,Tea Pack,Rawalpindi,4,3400
+2026-11-18,Soap,Rawalpindi,5,600
+2026-11-19,Flour 10kg,Rawalpindi,11,14850
+2026-11-19,Flour 10kg,Islamabad,12,16200
+2026-11-19,Sugar 1kg,Lahore,8,1280
+2026-11-19,Soap,Peshawar,1,120
+2026-11-20,Sugar 1kg,Lahore,11,1760
+2026-11-20,Biscuits,Rawalpindi,3,180
+2026-11-20,Cooking Oil,Rawalpindi,6,15600
+2026-11-21,Soap,Peshawar,10,1200
+2026-11-21,Milk Carton,Rawalpindi,6,1740
+2026-11-21,Flour 10kg,Peshawar,3,4050
+2026-11-22,Biscuits,Rawalpindi,9,540
+2026-11-23,Cooking Oil,Peshawar,1,2600
+2026-11-23,Flour 10kg,Rawalpindi,6,8100
+2026-11-24,Milk Carton,Peshawar,2,580
+2026-11-24,Soap,Lahore,10,1200
+2026-11-24,Rice 5kg,Peshawar,6,11400
+2026-11-25,Rice 5kg,Rawalpindi,6,11400
+2026-11-25,Biscuits,Rawalpindi,2,120
+2026-11-25,Flour 10kg,Peshawar,6,8100
+2026-11-26,Biscuits,Peshawar,4,240
+2026-11-26,Flour 10kg,Lahore,9,12150
+2026-11-26,Biscuits,Rawalpindi,11,660
+2026-11-26,Tea Pack,Rawalpindi,2,1700
+2026-11-27,Sugar 1kg,Islamabad,8,1280
+2026-11-28,Soap,Rawalpindi,80,9600
+2026-11-28,Sugar 1kg,Lahore,3,480
+2026-11-28,Sugar 1kg,Lahore,240,38400
+2026-11-29,Milk Carton,Rawalpindi,1,290
+2026-11-29,Tea Pack,Islamabad,10,8500
+2026-11-29,Cooking Oil,Rawalpindi,11,28600
+2026-11-30,Cooking Oil,Rawalpindi,8,20800
+2026-11-30,Soap,Peshawar,6,720

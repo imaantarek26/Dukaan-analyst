@@ -1,0 +1,365 @@
+[
+ {
+  "q": "Which city had the highest sales?",
+  "expect": {
+   "operation": "top",
+   "group": "city"
+  }
+ },
+ {
+  "q": "Top 3 products by sales",
+  "expect": {
+   "operation": "top",
+   "group": "product",
+   "n": 3
+  }
+ },
+ {
+  "q": "Which product sells the most?",
+  "expect": {
+   "operation": "top",
+   "group": "product"
+  }
+ },
+ {
+  "q": "Lowest sales city",
+  "expect": {
+   "operation": "bottom",
+   "group": "city"
+  }
+ },
+ {
+  "q": "Worst 2 products",
+  "expect": {
+   "operation": "bottom",
+   "group": "product",
+   "n": 2
+  }
+ },
+ {
+  "q": "Total sales",
+  "expect": {
+   "operation": "total",
+   "value": "sales"
+  }
+ },
+ {
+  "q": "How much did we sell in 2025?",
+  "expect": {
+   "operation": "total",
+   "year": 2025
+  }
+ },
+ {
+  "q": "Total sales in Lahore",
+  "expect": {
+   "operation": "total",
+   "filters": {
+    "city": "Lahore"
+   }
+  }
+ },
+ {
+  "q": "Sales by city",
+  "expect": {
+   "operation": "total",
+   "group": "city"
+  }
+ },
+ {
+  "q": "Sales for each product",
+  "expect": {
+   "operation": "total",
+   "group": "product"
+  }
+ },
+ {
+  "q": "Average sales",
+  "expect": {
+   "operation": "average",
+   "value": "sales"
+  }
+ },
+ {
+  "q": "Average quantity by product",
+  "expect": {
+   "operation": "average",
+   "group": "product",
+   "value": "quantity"
+  }
+ },
+ {
+  "q": "How many sales in March 2026?",
+  "expect": {
+   "operation": "count",
+   "month": 3,
+   "year": 2026
+  }
+ },
+ {
+  "q": "Number of orders by city",
+  "expect": {
+   "operation": "count",
+   "group": "city"
+  }
+ },
+ {
+  "q": "Show the monthly trend",
+  "expect": {
+   "operation": "trend"
+  }
+ },
+ {
+  "q": "Sales over time in Islamabad",
+  "expect": {
+   "operation": "trend",
+   "filters": {
+    "city": "Islamabad"
+   }
+  }
+ },
+ {
+  "q": "Any unusual orders?",
+  "expect": {
+   "operation": "unusual"
+  }
+ },
+ {
+  "q": "Show strange entries",
+  "expect": {
+   "operation": "unusual"
+  }
+ },
+ {
+  "q": "Give me a summary",
+  "expect": {
+   "operation": "summary"
+  }
+ },
+ {
+  "q": "Overview of 2026",
+  "expect": {
+   "operation": "summary",
+   "year": 2026
+  }
+ },
+ {
+  "q": "Which item brought the most revenue?",
+  "expect": {
+   "operation": "top",
+   "group": "product",
+   "value": "sales"
+  }
+ },
+ {
+  "q": "Top city by quantity",
+  "expect": {
+   "operation": "top",
+   "group": "city",
+   "value": "quantity"
+  }
+ },
+ {
+  "q": "Total quantity of Soap",
+  "expect": {
+   "operation": "total",
+   "value": "quantity",
+   "filters": {
+    "product": "Soap"
+   }
+  }
+ },
+ {
+  "q": "Best selling item in Peshawar",
+  "expect": {
+   "operation": "top",
+   "group": "product",
+   "filters": {
+    "city": "Peshawar"
+   }
+  }
+ },
+ {
+  "q": "sab se zyada sale kis city mein hui?",
+  "expect": {
+   "operation": "top",
+   "group": "city"
+  }
+ },
+ {
+  "q": "sab se kam sale kis shehar mein hui?",
+  "expect": {
+   "operation": "bottom",
+   "group": "city"
+  }
+ },
+ {
+  "q": "kul sales kitni hain",
+  "expect": {
+   "operation": "total",
+   "value": "sales"
+  }
+ },
+ {
+  "q": "Lahore mein kitni sale hui",
+  "expect": {
+   "operation": "total",
+   "filters": {
+    "city": "Lahore"
+   }
+  }
+ },
+ {
+  "q": "ausat sale kya hai",
+  "expect": {
+   "operation": "average"
+  }
+ },
+ {
+  "q": "har mahine ki sale dikhao",
+  "expect": {
+   "operation": "trend"
+  }
+ },
+ {
+  "q": "koi ajeeb order hai?",
+  "expect": {
+   "operation": "unusual"
+  }
+ },
+ {
+  "q": "sab se zyada bikne wali cheez",
+  "expect": {
+   "operation": "top",
+   "group": "product"
+  }
+ },
+ {
+  "q": "2025 ka khulasa",
+  "expect": {
+   "operation": "summary",
+   "year": 2025
+  }
+ },
+ {
+  "q": "What will sales be next year?",
+  "expect": {
+   "operation": "unsupported"
+  }
+ },
+ {
+  "q": "Why did customers leave?",
+  "expect": {
+   "operation": "unsupported"
+  }
+ },
+ {
+  "q": "What is the weather today?",
+  "expect": {
+   "operation": "unsupported"
+  }
+ },
+ {
+  "q": "What is my profit margin?",
+  "expect": {
+   "operation": "unsupported"
+  }
+ },
+ {
+  "q": "Which month was the best?",
+  "expect": {
+   "operation": "trend"
+  }
+ },
+ {
+  "q": "Which shehar buys the least?",
+  "expect": {
+   "operation": "bottom",
+   "group": "city"
+  }
+ },
+ {
+  "q": "Rice 5kg sales in December 2025",
+  "expect": {
+   "operation": "total",
+   "filters": {
+    "product": "Rice 5kg"
+   },
+   "month": 12,
+   "year": 2025
+  }
+ },
+ {
+  "q": "top 5 cheezein",
+  "expect": {
+   "operation": "top",
+   "group": "product",
+   "n": 5
+  }
+ },
+ {
+  "q": "Compare the cities",
+  "expect": {
+   "operation": "total",
+   "group": "city"
+  }
+ },
+ {
+  "q": "Which city is doing badly?",
+  "expect": {
+   "operation": "bottom",
+   "group": "city"
+  }
+ },
+ {
+  "q": "How are we doing?",
+  "expect": {
+   "operation": "summary"
+  }
+ },
+ {
+  "q": "What should I restock?",
+  "expect": {
+   "operation": "top",
+   "group": "product"
+  }
+ },
+ {
+  "q": "Tea Pack trend",
+  "expect": {
+   "operation": "trend",
+   "filters": {
+    "product": "Tea Pack"
+   }
+  }
+ },
+ {
+  "q": "sugar kitna bika?",
+  "expect": {
+   "operation": "total",
+   "filters": {
+    "product": "Sugar 1kg"
+   }
+  }
+ },
+ {
+  "q": "pichle saal ki total sale",
+  "expect": {
+   "operation": "total",
+   "year": 2025
+  }
+ },
+ {
+  "q": "Which city orders most often?",
+  "expect": {
+   "operation": "count",
+   "group": "city"
+  }
+ },
+ {
+  "q": "Is business going up or down?",
+  "expect": {
+   "operation": "trend"
+  }
+ }
+]
